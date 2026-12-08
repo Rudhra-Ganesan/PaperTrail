@@ -1,0 +1,222 @@
+{
+ "paper_id": "dysarthric-asr",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Use of Speech Impairment Severity for Dysarthric Speech Recognition",
+ "task": "Dysarthric speech recognition",
+ "claims": [
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "17.82",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V. (Table 5 Sys.3)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "The ﬁnal system (Table 5 Sys.3) gives an overall WER of 17.82%",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "model 'DNN -> CONF. + W2V. (Table 5 Sys.3)' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "51.25",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V. (Table 5 Sys.3)",
+   "condition": "very low intelligibility",
+   "page": "4",
+   "quote": "(51.25% on very low intelligibility) on the UASpeech test set",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "model 'DNN -> CONF. + W2V. (Table 5 Sys.3)' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "17.41",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V. (Table 5 Sys.3)",
+   "condition": "low intelligibility",
+   "page": "1",
+   "quote": "and 17.41% on very low and low intelligibility",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "model 'DNN -> CONF. + W2V. (Table 5 Sys.3)' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "29.19",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "E2E Conformer (Table 3 Sys.3)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "29.19",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "22.07",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Wav2vec 2.0 (Table 4 Sys.3)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "22.07",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "23.78",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN (Table 2 Sys.14)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "23.78",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "30.76",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Sheffield-2020 Fine-tuning CNN-TDNN speaker adaptation (15spk)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "30.76",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "26.37",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CUHK-2020 DNN + DA + LHUC SAT",
+   "condition": "overall",
+   "page": "4",
+   "quote": "26.37",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "30.50",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CUHK-2021 QuartzNet + CTC + Meta-learning + SAT",
+   "condition": "overall",
+   "page": "4",
+   "quote": "30.50",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "30.30",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Sheffield-2022 DA + Source Filter Features + iVector adapt",
+   "condition": "overall",
+   "page": "4",
+   "quote": "30.30",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "22.48",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "BUT-2022 Wav2vec 2.0 + fMLLR + xVectors (15spk)",
+   "condition": "overall",
+   "page": "4",
+   "quote": "22.48",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Word Error Rate (WER)",
+   "value": "22.83",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CUHK-2022 DA + TDNN + Wav2vec 2.0 feat. + system combination",
+   "condition": "overall",
+   "page": "4",
+   "quote": "22.83",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 20.11,
+ "llm_calls": 2,
+ "input_tokens": 14886,
+ "output_tokens": 1499,
+ "llm_seconds": 18.66,
+ "cost_usd": 0.008213,
+ "log": [
+  "ingest: 5 pages, 6 tables, 0 new chunks",
+  "plan: datasets=['UASpeech'] metrics=['Word Error Rate (WER)']",
+  "retrieve: 7 queries -> 20 passages (23770 chars)",
+  "extract: 12 claims",
+  "verify (round 0): {'verified': 12, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 12, dropped 0"
+ ]
+}

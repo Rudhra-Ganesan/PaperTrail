@@ -1,0 +1,11 @@
+langgraph
+google-genai
+openai
+pymupdf
+chromadb
+rapidfuzz
+streamlit
+pandas
+tabulate
+python-dotenv
+requests

@@ -1,0 +1,99 @@
+{
+ "paper_id": "skin-lesion",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Automatic Skin Lesion Segmentation Using Deep Fully Convolutional Networks",
+ "task": "skin lesion segmentation",
+ "claims": [
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.738",
+   "unit": "",
+   "dataset": "validation set",
+   "model": "Model-I",
+   "condition": "100 independent validation images",
+   "page": "4",
+   "quote": "0.738",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.731",
+   "unit": "",
+   "dataset": "validation set",
+   "model": "Model-II",
+   "condition": "100 independent validation images",
+   "page": "4",
+   "quote": "0.731",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.724",
+   "unit": "",
+   "dataset": "validation set",
+   "model": "Model-III",
+   "condition": "100 independent validation images",
+   "page": "4",
+   "quote": "0.724",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.730",
+   "unit": "",
+   "dataset": "validation set",
+   "model": "Model-IV",
+   "condition": "100 independent validation images",
+   "page": "4",
+   "quote": "0.730",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.749",
+   "unit": "",
+   "dataset": "validation set",
+   "model": "Model-IV",
+   "condition": "100 independent validation images",
+   "page": "4",
+   "quote": "0.749",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 2.88,
+ "llm_calls": 1,
+ "input_tokens": 2812,
+ "output_tokens": 465,
+ "llm_seconds": 1.76,
+ "cost_usd": 0.002006,
+ "log": [
+  "single prompt over full text"
+ ]
+}

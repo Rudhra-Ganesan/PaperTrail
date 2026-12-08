@@ -1,0 +1,419 @@
+{
+ "paper_id": "dysarthria-severity",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Classification of Dysarthria based on the Levels of Severity. A Systematic Review",
+ "task": "dysarthria severity classification",
+ "claims": [
+  {
+   "metric": "accuracy",
+   "value": "95.17",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "CNN",
+   "condition": "Scalagram features",
+   "page": "7",
+   "quote": "they achieved the highest accuracy using Scalgram features at 95.17%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 94.2,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "95",
+   "unit": "%",
+   "dataset": "Torgo",
+   "model": "SVM",
+   "condition": "mel spectrogram",
+   "page": "7",
+   "quote": "with an accuracy of 95% using SVM for mel spectrogram.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99.5",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "CNN",
+   "condition": "audio-visual joint features",
+   "page": "7",
+   "quote": "evaluated on UA Speech dataset with an accuracy up to 99.5%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "93.97",
+   "unit": "%",
+   "dataset": "overall",
+   "model": "overall",
+   "condition": "MFCCs, constant-Q cepstral coefficients, prosody, articulation, phonation, and glottal functioning",
+   "page": "7",
+   "quote": "Ref.[63] using MFCCs, constant-Q cepstral coefficients, prosody, articulation, phonation, and glottal functioning achieved 93.97% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99.9",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "overall",
+   "condition": "spectral, cepstral, and frame-level features",
+   "page": "7",
+   "quote": "Another example is the study that achieved 99.9% with UA Speech dataset [65] used a mix of spectral, cepstral, and frame-level features.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96",
+   "unit": "%",
+   "dataset": "overall",
+   "model": "overall",
+   "condition": "breathiness features",
+   "page": "7",
+   "quote": "and reached 96%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99",
+   "unit": "%",
+   "dataset": "overall",
+   "model": "CNN",
+   "condition": "MFCC features set, utterance length 300",
+   "page": "7",
+   "quote": "and achieved up to 99% accuracy rate after experiencing several trails with different utterances lengths, 50, 200, and 300",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.99",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "KNN",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "TORGO dataset exhibited moderate mean accuracies ranging from 73.99% (KNN) to 92.47% (DL)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "92.47",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "DL",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "to 92.47% (DL)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.15",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "CNN",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "with a notable performance from CNN (88.15%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "98.17",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "MLP",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "The UA Speech dataset showed higher mean accuracies, with MLP achieving 98.17% accuracy",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.94",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "LSTM",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "followed closely by LSTM (96.94%) and CNN (96.23%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.23",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "CNN",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "and CNN (96.23%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "SVM",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "The Qolt dataset had lower mean accuracies, with SVM and RF achieving approximately 70% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "RF",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "with SVM and RF achieving approximately 70% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "94.45",
+   "unit": "%",
+   "dataset": "Numours",
+   "model": "SVM",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "The Numours dataset demonstrated high mean accuracies of 94.45% (SVM) and 95.8% (RF).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "95.8",
+   "unit": "%",
+   "dataset": "Numours",
+   "model": "RF",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "and 95.8% (RF).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96",
+   "unit": "%",
+   "dataset": "Others",
+   "model": "SVM",
+   "condition": "audio-based features",
+   "page": "8",
+   "quote": "with SVM and CNN achieving mean accuracies of 96% and 91.8%, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 86.5,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "91.8",
+   "unit": "%",
+   "dataset": "Others",
+   "model": "CNN",
+   "condition": "audio-based features",
+   "page": "9",
+   "quote": "achieving mean accuracies of 96% and 91.8%, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "65.52",
+   "unit": "%",
+   "dataset": "overall",
+   "model": "Wav2vec 2.0 XLS-R",
+   "condition": "self-supervised learning",
+   "page": "9",
+   "quote": "Newer techniques like self-supervised learning with Wav2vec 2.0 XLS-R, as seen in [64], didn’t perform as well, achieving only a 65.52% accuracy rate.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "77.28",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "SVM",
+   "condition": "audio-based features",
+   "page": "9",
+   "quote": "In the TORGO dataset, SVM achieved a mean accuracy of 77.28%, while RF achieved 79.17% of mean accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "79.17",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "RF",
+   "condition": "audio-based features",
+   "page": "9",
+   "quote": "while RF achieved 79.17% of mean accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.25",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "SVM",
+   "condition": "audio-based features",
+   "page": "9",
+   "quote": "with SVM reaching 80.25% and RF reaching 82.69%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "82.69",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "RF",
+   "condition": "audio-based features",
+   "page": "9",
+   "quote": "and RF reaching 82.69%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99.2",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "LSTM",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "In the TORGO dataset, CNN achieved an accuracy of 88.15%, while LSTM achieved 99.2% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 12.8,
+ "llm_calls": 1,
+ "input_tokens": 22951,
+ "output_tokens": 2476,
+ "llm_seconds": 5.41,
+ "cost_usd": 0.013075,
+ "log": [
+  "single prompt over full text"
+ ]
+}

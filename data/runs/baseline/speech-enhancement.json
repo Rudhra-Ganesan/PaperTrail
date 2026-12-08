@@ -1,0 +1,403 @@
+{
+ "paper_id": "speech-enhancement",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "The PESQetarian: On the Relevance of Goodhart’s Law for Speech Enhancement",
+ "task": "Speech Enhancement",
+ "claims": [
+  {
+   "metric": "PESQ",
+   "value": "1.97",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "Noisy | — | 1.97±0.75",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "POLQA",
+   "value": "3.11",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "3.11±0.79 (57%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "8.4",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "8.4±5.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "ESTOI",
+   "value": "0.79",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "0.79±0.15",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "DNSMOS OVRL",
+   "value": "2.69",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "2.69±0.53",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "8.3",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": "3",
+   "quote": "8.3±16.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "2.78",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "MSE | MSE↓ | 2.78±0.74",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "POLQA",
+   "value": "3.87",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "3.87±0.56 (56%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "18.8",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "18.8±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "ESTOI",
+   "value": "0.87",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "0.87±0.10",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "DNSMOS OVRL",
+   "value": "3.13",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "3.13±0.23",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "7.6",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": "3",
+   "quote": "7.6±15.8",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "3.82",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "PESQetarian | PESQ↑ | 3.82±0.57",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "POLQA",
+   "value": "1.46",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "1.46±0.48 (56%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "-19.8",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "−19.8±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "ESTOI",
+   "value": "0.84",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "0.84±0.09",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "DNSMOS OVRL",
+   "value": "2.06",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "2.06±0.46",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "8.5",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": "3",
+   "quote": "8.5±16.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "3.26",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "PESQ-SDR | PESQ↑, SDR↓ | 3.26±0.40",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "POLQA",
+   "value": "1.44",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "1.44±0.31 (41%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "-70.6",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "−70.6±10.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "ESTOI",
+   "value": "0.72",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "0.72±0.17",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "DNSMOS OVRL",
+   "value": "1.70",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "1.70±0.39",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "60.4",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": "3",
+   "quote": "60.4±37.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 8.13,
+ "llm_calls": 1,
+ "input_tokens": 9271,
+ "output_tokens": 2153,
+ "llm_seconds": 4.97,
+ "cost_usd": 0.008164,
+ "log": [
+  "single prompt over full text"
+ ]
+}

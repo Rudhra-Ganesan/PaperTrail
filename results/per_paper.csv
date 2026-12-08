@@ -1,0 +1,5 @@
+paper_id,method,n_pred,n_gold,tp,precision,recall,f1,value_recall,context_acc,made_up,made_up_rate,unverified_rate,seconds,cost_usd,tokens,manual_seconds,labeler
+medical-segmentation,baseline,8,6,6,0.75,1.0,0.8571428571428571,1.0,1.0,0,0.0,0.0,3.94,0.003121,2982,,claude-demo
+medical-segmentation,agent,8,6,5,0.625,0.8333333333333334,0.7142857142857143,1.0,1.0,0,0.0,0.0,13.69,0.004163,5134,,claude-demo
+skin-lesion,baseline,5,5,0,0.0,0.0,0.0,1.0,0.0,0,0.0,0.0,2.88,0.002006,3277,,claude-demo
+skin-lesion,agent,5,5,5,1.0,1.0,1.0,1.0,1.0,0,0.0,0.0,7.44,0.002943,4669,,claude-demo

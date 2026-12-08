@@ -1,0 +1,14 @@
+{
+ "paper_id": "skin-lesion",
+ "labeler": "claude-demo",
+ "seconds_spent": 0,
+ "complete": true,
+ "note": "Demo label made by Claude to smoke-test the eval. Replace with your own. Table 1 prints 'Model-IV' twice; the fifth column is taken as Model-V.",
+ "claims": [
+  {"metric": "segmentation score (thresholded Jaccard)", "value": "0.738", "unit": "", "dataset": "ISIC 2018 Task 1", "model": "Model-I (U-Net style FCN)", "condition": "validation set, 100 images", "page": 4},
+  {"metric": "segmentation score (thresholded Jaccard)", "value": "0.731", "unit": "", "dataset": "ISIC 2018 Task 1", "model": "Model-II (U-Net style FCN)", "condition": "validation set, 100 images", "page": 4},
+  {"metric": "segmentation score (thresholded Jaccard)", "value": "0.724", "unit": "", "dataset": "ISIC 2018 Task 1", "model": "Model-III (U-Net style FCN)", "condition": "validation set, 100 images", "page": 4},
+  {"metric": "segmentation score (thresholded Jaccard)", "value": "0.730", "unit": "", "dataset": "ISIC 2018 Task 1", "model": "Model-IV (U-Net style FCN)", "condition": "validation set, 100 images", "page": 4},
+  {"metric": "segmentation score (thresholded Jaccard)", "value": "0.749", "unit": "", "dataset": "ISIC 2018 Task 1", "model": "Model-V (U-Net style FCN)", "condition": "validation set, 100 images", "page": 4}
+ ]
+}

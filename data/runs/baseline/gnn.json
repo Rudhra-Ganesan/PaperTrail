@@ -1,0 +1,355 @@
+{
+ "paper_id": "gnn",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "A Deep Graph Wavelet Convolutional Neural Network for Semi-supervised Node Classification",
+ "task": "Semi-supervised node classification",
+ "claims": [
+  {
+   "metric": "accuracy",
+   "value": "73.3",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] 73.3% 58.9% 73.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "58.9",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] 73.3% 58.9% 73.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.9",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] 73.3% 58.9% 73.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "81.2",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "ChebyNet",
+   "condition": "overall",
+   "page": "5",
+   "quote": "ChebyNet [30] 81.2% 69.8% 74.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "69.8",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "ChebyNet",
+   "condition": "overall",
+   "page": "5",
+   "quote": "ChebyNet [30] 81.2% 69.8% 74.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "74.4",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "ChebyNet",
+   "condition": "overall",
+   "page": "5",
+   "quote": "ChebyNet [30] 81.2% 69.8% 74.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "81.5",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] 81.5% 70.3% 79.0%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70.3",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] 81.5% 70.3% 79.0%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "79.0",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] 81.5% 70.3% 79.0%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "83.1",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GAT",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GAT [32] 83.1% 70.8% 78.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70.8",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "GAT",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GAT [32] 83.1% 70.8% 78.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "78.5",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "GAT",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GAT [32] 83.1% 70.8% 78.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "83.3",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "APPNP",
+   "condition": "overall",
+   "page": "5",
+   "quote": "APPNP [13] 83.3% 71.8% 80.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "71.8",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "APPNP",
+   "condition": "overall",
+   "page": "5",
+   "quote": "APPNP [13] 83.3% 71.8% 80.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.1",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "APPNP",
+   "condition": "overall",
+   "page": "5",
+   "quote": "APPNP [13] 83.3% 71.8% 80.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "85.5",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] 85.5% 73.4% 80.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.4",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] 85.5% 73.4% 80.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.3",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] 85.5% 73.4% 80.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "86.4",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC 86.4% 75.0% 81.6%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "75.0",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC 86.4% 75.0% 81.6%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "81.6",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC 86.4% 75.0% 81.6%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 13.19,
+ "llm_calls": 1,
+ "input_tokens": 15838,
+ "output_tokens": 2081,
+ "llm_seconds": 6.95,
+ "cost_usd": 0.009954,
+ "log": [
+  "single prompt over full text"
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "paper_id": "machine-translation",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Low-Resource Machine Translation Training Curriculum Fit for Low-Resource Languages",
+ "task": "Low-Resource Neural Machine Translation",
+ "claims": [
+  {
+   "metric": "BLEU",
+   "value": "29.3",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "so-en, Supervised",
+   "page": "1",
+   "quote": "our training curriculum achieves a new stateof-the-art result on the Somali dataset (BLEU of 29.3 for Somali→English).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "F1",
+   "value": "0.24",
+   "unit": "",
+   "dataset": "Tatoeba",
+   "model": "mBERT + RMSS",
+   "condition": "en-kk",
+   "page": "5",
+   "quote": "mBERT + RMSS 0.25 0.24 0.24",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "F1",
+   "value": "0.23",
+   "unit": "",
+   "dataset": "Tatoeba",
+   "model": "dict(Projected) +Jaccard_sim",
+   "condition": "en-kk",
+   "page": "5",
+   "quote": "dict(Projected) +Jaccard_sim 0.3 0.19 0.23",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "F1",
+   "value": "0.20",
+   "unit": "",
+   "dataset": "Tatoeba",
+   "model": "mBERT + RMSS",
+   "condition": "en-gu",
+   "page": "5",
+   "quote": "0.21 0.2 0.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "F1",
+   "value": "0.18",
+   "unit": "",
+   "dataset": "Tatoeba",
+   "model": "dict(Projected) +Jaccard_sim",
+   "condition": "en-gu",
+   "page": "5",
+   "quote": "0.27 0.14 0.18",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "31.4",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "en-gu, Supervised, Multilingual",
+   "page": "7",
+   "quote": "Google Translate Supervised Multilingual 31.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "26.2",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "gu-en, Supervised, Multilingual",
+   "page": "7",
+   "quote": "Google Translate Supervised Multilingual 31.4 26.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "23.1",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "en-kk, Supervised, Multilingual",
+   "page": "7",
+   "quote": "23.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "28.9",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "kk-en, Supervised, Multilingual",
+   "page": "7",
+   "quote": "28.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "22.7",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "en-so, Supervised, Multilingual",
+   "page": "7",
+   "quote": "22.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "27.7",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "Google Translate",
+   "condition": "so-en, Supervised, Multilingual",
+   "page": "7",
+   "quote": "27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "0.1",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "mBART251",
+   "condition": "en-gu, Supervised, Multilingual",
+   "page": "7",
+   "quote": "mBART251 Supervised Multilingual 0.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "0.3",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "mBART251",
+   "condition": "gu-en, Supervised, Multilingual",
+   "page": "7",
+   "quote": "0.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "2.5",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "mBART251",
+   "condition": "en-kk, Supervised, Multilingual",
+   "page": "7",
+   "quote": "2.5",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "7.4",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "mBART251",
+   "condition": "kk-en, Supervised, Multilingual",
+   "page": "7",
+   "quote": "7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "15.9",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "en-gu, Weakly-supervised, Until Convergence",
+   "page": "7",
+   "quote": "15.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "13.2",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "gu-en, Weakly-supervised, Until Convergence",
+   "page": "7",
+   "quote": "13.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "7.9",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "en-kk, Supervised, Time-Constrained",
+   "page": "7",
+   "quote": "7.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "10.7",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "kk-en, Supervised, Time-Constrained",
+   "page": "7",
+   "quote": "10.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "23.6",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "en-so, Supervised, Time-Constrained",
+   "page": "7",
+   "quote": "23.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "29.3",
+   "unit": "",
+   "dataset": "Somali dataset",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "so-en, Supervised, Time-Constrained",
+   "page": "7",
+   "quote": "29.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "online codelength",
+   "value": "2517.3",
+   "unit": "kbits",
+   "dataset": "Gujarati dataset",
+   "model": "(BT + MT)",
+   "condition": "en-gu, Supervised",
+   "page": "14",
+   "quote": "(BT + MT) Supervised 1143.6 484.9 472.5 416.3 2517.3",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "dataset 'Gujarati dataset' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 14
+   }
+  },
+  {
+   "metric": "online codelength",
+   "value": "1866.0",
+   "unit": "kbits",
+   "dataset": "Gujarati dataset",
+   "model": "MLM + (BT + AE) + (BT + MTc)",
+   "condition": "en-gu, Supervised",
+   "page": "14",
+   "quote": "MLM + (BT + AE) + (BT + MTc) Supervised 536.9 481.8 447.5 399.8 1866.0",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "dataset 'Gujarati dataset' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 14
+   }
+  },
+  {
+   "metric": "online codelength",
+   "value": "2008.4",
+   "unit": "kbits",
+   "dataset": "Gujarati dataset",
+   "model": "(BT + MT)",
+   "condition": "gu-en, Supervised",
+   "page": "14",
+   "quote": "(BT + MT) Supervised 816.5 424.7 406.8 360.5 2008.4",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "dataset 'Gujarati dataset' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 14
+   }
+  },
+  {
+   "metric": "online codelength",
+   "value": "1660.2",
+   "unit": "kbits",
+   "dataset": "Gujarati dataset",
+   "model": "MLM + (BT + AE) + (BT + MTc)",
+   "condition": "gu-en, Supervised",
+   "page": "14",
+   "quote": "MLM + (BT + AE) + (BT + MTc) Supervised 497.8 419.6 394.7 348.1 1660.2",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "dataset 'Gujarati dataset' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 14
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 21.76,
+ "llm_calls": 2,
+ "input_tokens": 9566,
+ "output_tokens": 2821,
+ "llm_seconds": 19.16,
+ "cost_usd": 0.009922,
+ "log": [
+  "ingest: 14 pages, 7 tables, 0 new chunks",
+  "plan: datasets=['Gujarati Wikipedia', 'Somali Wikipedia', 'Kazakh Wikipedia', 'Somali dataset'] metrics=['BLEU']",
+  "retrieve: 8 queries -> 22 passages (22773 chars)",
+  "extract: 25 claims",
+  "verify (round 0): {'verified': 25, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 25, dropped 0"
+ ]
+}

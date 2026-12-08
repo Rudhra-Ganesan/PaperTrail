@@ -1,0 +1,343 @@
+{
+ "paper_id": "dysarthric-asr",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Use of Speech Impairment Severity for Dysarthric Speech Recognition",
+ "task": "Dysarthric speech recognition",
+ "claims": [
+  {
+   "metric": "WER",
+   "value": "17.82",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "overall",
+   "page": "1",
+   "quote": "Using the best system the lowest published WER of 17.82% (51.25% on very low intelligibility) was obtained on UASpeech.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "51.25",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "very low intelligibility",
+   "page": "1",
+   "quote": "Using the best system the lowest published WER of 17.82% (51.25% on very low intelligibility) was obtained on UASpeech.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "17.41",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "low intelligibility",
+   "page": "1",
+   "quote": "The lowest published WER of 17.82% (51.25% and 17.41% on very low and low intelligibility) was obtained on the UASpeech test set",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "51.25",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "very low intelligibility",
+   "page": "1",
+   "quote": "The lowest published WER of 17.82% (51.25% and 17.41% on very low and low intelligibility) was obtained on the UASpeech test set",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "17.82",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "overall",
+   "page": "2",
+   "quote": "gave an overall WER of 17.82% on the UASpeech test set of 16 dysarthric speakers.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "32.96",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Seve. DNN",
+   "condition": "30.6h training set, overall",
+   "page": "4",
+   "quote": "70.96 35.29 26.35 11.05 47.47 23.60 32.96",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "31.45",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "30.6h training set, overall",
+   "page": "4",
+   "quote": "69.82 32.61 24.53 10.40 46.18 21.94 31.45",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "27.50",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "30.6h training set, overall",
+   "page": "4",
+   "quote": "63.83† 28.00† 19.80† 8.68† 41.71† 18.33† 27.50†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "27.12",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "30.6h training set, overall",
+   "page": "4",
+   "quote": "63.65† 28.11† 18.31† 8.41† 41.99† 17.52† 27.12†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "29.45",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Seve. DNN",
+   "condition": "130.1h training set, overall",
+   "page": "4",
+   "quote": "66.61 29.52 22.70 9.90 43.55 20.35 29.45",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "28.73",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "130.1h training set, overall",
+   "page": "4",
+   "quote": "66.45 28.95 20.37 9.62 42.46 19.86 28.73",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "26.26",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "130.1h training set, overall",
+   "page": "4",
+   "quote": "61.55† 27.52† 17.31† 8.22† 40.18† 17.28† 26.26†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "23.78",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN",
+   "condition": "190h training set, overall",
+   "page": "4",
+   "quote": "62.31 25.15† 13.00† 4.66† 33.43† 17.55 23.78†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "53.17",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CONF.",
+   "condition": "130.1h training set, overall",
+   "page": "4",
+   "quote": "73.88 53.12 49.92 42.03 99.14 23.51 53.17",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "29.19",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CONF.",
+   "condition": "190h training set, overall",
+   "page": "4",
+   "quote": "65.18† 34.90† 24.21† 5.00† 47.77† 17.20† 29.19†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "31.61",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "W2V.",
+   "condition": "30.6h training set, overall",
+   "page": "4",
+   "quote": "68.25 37.81 24.00 8.13 52.25 18.29 31.61",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "22.07",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "W2V.",
+   "condition": "40h training set, overall",
+   "page": "4",
+   "quote": "59.38† 23.91† 12.10† 2.91† 33.27† 14.85† 22.07†",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "22.22",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF.",
+   "condition": "190h training set, overall",
+   "page": "4",
+   "quote": "60.66 22.82 11.37 3.80 31.62 16.15 22.22",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "model 'DNN -> CONF.' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "18.21",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> W2V.",
+   "condition": "overall",
+   "page": "4",
+   "quote": "52.00 18.26 8.35 2.58 26.41 12.92 18.21",
+   "check": {
+    "status": "verified",
+    "reasons": [
+     "model 'DNN -> W2V.' not found in paper"
+    ],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "17.82",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DNN -> CONF. + W2V.",
+   "condition": "overall",
+   "page": "4",
+   "quote": "51.25 17.41 8.16 2.66 26.45 12.26 17.82",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 15.36,
+ "llm_calls": 1,
+ "input_tokens": 17084,
+ "output_tokens": 2539,
+ "llm_seconds": 9.55,
+ "cost_usd": 0.011473,
+ "log": [
+  "single prompt over full text"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "paper_id": "qa-rag",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Same Agent, Different Answers: A Repeat-Aware Audit of Corpus-Induced Answer Churn in Retrieval-Augmented QA",
+ "task": "Retrieval-Augmented Question Answering",
+ "claims": [
+  {
+   "metric": "normalized-exact excess churn",
+   "value": "6.44",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "1",
+   "quote": "In a preregistered 400-question Natural Questions study, normalized-exact and blinded-semantic excess churn are 6.44 and 10.25 percentage points while exact-match accuracy changes by only −1.50 points.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "blinded-semantic excess churn",
+   "value": "10.25",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "1",
+   "quote": "In a preregistered 400-question Natural Questions study, normalized-exact and blinded-semantic excess churn are 6.44 and 10.25 percentage points while exact-match accuracy changes by only −1.50 points.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "exact-match accuracy change",
+   "value": "-1.50",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "1",
+   "quote": "In a preregistered 400-question Natural Questions study, normalized-exact and blinded-semantic excess churn are 6.44 and 10.25 percentage points while exact-match accuracy changes by only −1.50 points.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "semantic excess churn",
+   "value": "8.75",
+   "unit": "pp",
+   "dataset": "Natural Questions subset",
+   "model": "DeepSeek generator and serving configuration (V4-Pro)",
+   "condition": "100-question subset replication",
+   "page": "1",
+   "quote": "An outcome-blind post-hoc 100-question subset replication with a second DeepSeek generator and serving configuration finds 8.75 pp of semantic excess churn even as exact match rises by 3.00 percentage points.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "exact match change",
+   "value": "3.00",
+   "unit": "pp",
+   "dataset": "Natural Questions subset",
+   "model": "DeepSeek generator and serving configuration (V4-Pro)",
+   "condition": "100-question subset replication",
+   "page": "1",
+   "quote": "An outcome-blind post-hoc 100-question subset replication with a second DeepSeek generator and serving configuration finds 8.75 pp of semantic excess churn even as exact match rises by 3.00 percentage points.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "Normalized exact excess churn",
+   "value": "6.438",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "6",
+   "quote": "NQ confirmatory | Normalized exact | 25.250 | 18.813 | 6.438 | 4.563 | [4.188, 8.750]",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Blind semantic excess churn",
+   "value": "10.250",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "6",
+   "quote": "NQ confirmatory | Blind semantic | 89.125 | 78.875 | 10.250 | 7.688 | [7.188, 13.438]",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Normalized exact excess churn",
+   "value": "3.000",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "6",
+   "quote": "TriviaQA supportive | Normalized exact | 64.500 | 61.500 | 3.000 | 0.500 | [0.000, 6.250]",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Blind semantic excess churn",
+   "value": "2.125",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "n1 to n7 corpus expansion",
+   "page": "6",
+   "quote": "TriviaQA supportive | Blind semantic | 96.750 | 94.625 | 2.125 | 0.375 | [0.125, 4.500]",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Semantic excess churn",
+   "value": "9.50",
+   "unit": "pp",
+   "dataset": "audit sample",
+   "model": "deepseek-v4-flash",
+   "condition": "original judge",
+   "page": "8",
+   "quote": "On the same sample, semantic excess churn is 9.50 pp with the original judge and 11.00 pp with the cross-family judge.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "Semantic excess churn",
+   "value": "11.00",
+   "unit": "pp",
+   "dataset": "audit sample",
+   "model": "OpenAI judge",
+   "condition": "cross-family judge",
+   "page": "8",
+   "quote": "On the same sample, semantic excess churn is 9.50 pp with the original judge and 11.00 pp with the cross-family judge.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 10.98,
+ "llm_calls": 1,
+ "input_tokens": 23719,
+ "output_tokens": 1555,
+ "llm_seconds": 3.97,
+ "cost_usd": 0.011003,
+ "log": [
+  "single prompt over full text"
+ ]
+}

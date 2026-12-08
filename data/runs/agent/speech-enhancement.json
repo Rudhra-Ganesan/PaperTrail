@@ -1,0 +1,216 @@
+{
+ "paper_id": "speech-enhancement",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "The PESQetarian: On the Relevance of Goodhart’s Law for Speech Enhancement",
+ "task": "speech enhancement",
+ "claims": [
+  {
+   "metric": "PESQ",
+   "value": "1.97",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": 3,
+   "quote": "1.97±0.75",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "8.4",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": 3,
+   "quote": "8.4±5.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "8.3",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "Noisy",
+   "condition": "overall",
+   "page": 3,
+   "quote": "8.3±16.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "2.78",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": 3,
+   "quote": "2.78±0.74",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "18.8",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": 3,
+   "quote": "18.8±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "7.6",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "MSE",
+   "condition": "overall",
+   "page": 3,
+   "quote": "7.6±15.8",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "3.82",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": 3,
+   "quote": "3.82±0.57",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "-19.8",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": 3,
+   "quote": "−19.8±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "8.5",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "PESQetarian",
+   "condition": "overall",
+   "page": 3,
+   "quote": "8.5±16.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "PESQ",
+   "value": "3.26",
+   "unit": "",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": 3,
+   "quote": "3.26±0.40",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "SI-SDR",
+   "value": "-70.6",
+   "unit": "dB",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": 3,
+   "quote": "−70.6±10.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "WER",
+   "value": "60.4",
+   "unit": "%",
+   "dataset": "VB-DMD",
+   "model": "PESQ-SDR",
+   "condition": "overall",
+   "page": 3,
+   "quote": "60.4±37.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.17,
+ "llm_calls": 2,
+ "input_tokens": 6684,
+ "output_tokens": 1239,
+ "llm_seconds": 5.13,
+ "cost_usd": 0.005103,
+ "log": [
+  "ingest: 5 pages, 1 tables, 0 new chunks",
+  "plan: datasets=['VB-DMD'] metrics=['PESQ', 'SI-SDR']",
+  "retrieve: 8 queries -> 14 passages (15944 chars)",
+  "extract: 12 claims",
+  "verify (round 0): {'verified': 12, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 12, dropped 0"
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "paper_id": "sentiment",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Is Domain Adaptation Always Helpful? A Frozen-Backbone Study of Cross-Domain Sentiment Transfer",
+ "task": "Sentiment analysis and cross-domain sentiment transfer",
+ "claims": [
+  {
+   "metric": "macro F1",
+   "value": "0.953",
+   "unit": "",
+   "dataset": "Yelp Reviews",
+   "model": "Qwen3-Emb-0.6B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.953",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.929",
+   "unit": "",
+   "dataset": "Amazon Polarity",
+   "model": "Qwen3-Emb-0.6B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.929",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.893",
+   "unit": "",
+   "dataset": "SST-2",
+   "model": "Qwen3-Emb-0.6B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.893",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.689",
+   "unit": "",
+   "dataset": "Financial PhraseBank",
+   "model": "Qwen3-Emb-0.6B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.689",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.972",
+   "unit": "",
+   "dataset": "Yelp Reviews",
+   "model": "Qwen3-Emb-4B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.972",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.948",
+   "unit": "",
+   "dataset": "Amazon Polarity",
+   "model": "Qwen3-Emb-4B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.948",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.908",
+   "unit": "",
+   "dataset": "SST-2",
+   "model": "Qwen3-Emb-4B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.908",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.793",
+   "unit": "",
+   "dataset": "Financial PhraseBank",
+   "model": "Qwen3-Emb-4B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.793",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.976",
+   "unit": "",
+   "dataset": "Yelp Reviews",
+   "model": "Qwen3-Emb-8B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.976",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.950",
+   "unit": "",
+   "dataset": "Amazon Polarity",
+   "model": "Qwen3-Emb-8B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.950",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.913",
+   "unit": "",
+   "dataset": "SST-2",
+   "model": "Qwen3-Emb-8B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.913",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.944",
+   "unit": "",
+   "dataset": "Financial PhraseBank",
+   "model": "Qwen3-Emb-8B",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.944",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.951",
+   "unit": "",
+   "dataset": "Yelp Reviews",
+   "model": "RoBERTa-base",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.951",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.918",
+   "unit": "",
+   "dataset": "Amazon Polarity",
+   "model": "RoBERTa-base",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.918",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.848",
+   "unit": "",
+   "dataset": "SST-2",
+   "model": "RoBERTa-base",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.848",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.748",
+   "unit": "",
+   "dataset": "Financial PhraseBank",
+   "model": "RoBERTa-base",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.748",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.921",
+   "unit": "",
+   "dataset": "Yelp Reviews",
+   "model": "FinBERT",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.921",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.891",
+   "unit": "",
+   "dataset": "Amazon Polarity",
+   "model": "FinBERT",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.891",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.854",
+   "unit": "",
+   "dataset": "SST-2",
+   "model": "FinBERT",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.854",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "macro F1",
+   "value": "0.731",
+   "unit": "",
+   "dataset": "Financial PhraseBank",
+   "model": "FinBERT",
+   "condition": "overall",
+   "page": "6",
+   "quote": "0.731",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.66,
+ "llm_calls": 2,
+ "input_tokens": 9084,
+ "output_tokens": 1987,
+ "llm_seconds": 5.84,
+ "cost_usd": 0.007693,
+ "log": [
+  "ingest: 9 pages, 5 tables, 0 new chunks",
+  "plan: datasets=['Yelp Reviews', 'Amazon Polarity', 'SST-2', 'Financial PhraseBank'] metrics=['macro F1']",
+  "retrieve: 7 queries -> 22 passages (22399 chars)",
+  "extract: 20 claims",
+  "verify (round 0): {'verified': 20, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 20, dropped 0"
+ ]
+}

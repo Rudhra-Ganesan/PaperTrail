@@ -1,0 +1,264 @@
+{
+ "paper_id": "ner",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Federated Named Entity Recognition",
+ "task": "Named Entity Recognition",
+ "claims": [
+  {
+   "metric": "Precision",
+   "value": "90.91",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "Centralized",
+   "page": "4",
+   "quote": "Centralized 90.91 90.12 90.51",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Recall",
+   "value": "90.12",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "Centralized",
+   "page": "4",
+   "quote": "Centralized 90.91 90.12 90.51",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "F1-score",
+   "value": "90.51",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "Centralized",
+   "page": "4",
+   "quote": "Centralized 90.91 90.12 90.51",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Precision",
+   "value": "88.85",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "8-clients-Uni",
+   "page": "4",
+   "quote": "8-clients-Uni 88.85 88.30 88.57",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Recall",
+   "value": "88.30",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "8-clients-Uni",
+   "page": "4",
+   "quote": "8-clients-Uni 88.85 88.30 88.57",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "F1-score",
+   "value": "88.57",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "8-clients-Uni",
+   "page": "4",
+   "quote": "8-clients-Uni 88.85 88.30 88.57",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Precision",
+   "value": "88.99",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "16-clients-Uni",
+   "page": "4",
+   "quote": "16-clients-Uni 88.99 87.69 88.34",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Recall",
+   "value": "87.69",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "16-clients-Uni",
+   "page": "4",
+   "quote": "16-clients-Uni 88.99 87.69 88.34",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "F1-score",
+   "value": "88.34",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "16-clients-Uni",
+   "page": "4",
+   "quote": "16-clients-Uni 88.99 87.69 88.34",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Precision",
+   "value": "88.52",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Uni",
+   "page": "4",
+   "quote": "32-clients-Uni 88.52 86.15 87.32",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Recall",
+   "value": "86.15",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Uni",
+   "page": "4",
+   "quote": "32-clients-Uni 88.52 86.15 87.32",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "F1-score",
+   "value": "87.32",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Uni",
+   "page": "4",
+   "quote": "32-clients-Uni 88.52 86.15 87.32",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Precision",
+   "value": "88.43",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Ske",
+   "page": "4",
+   "quote": "32-clients-Ske 88.43 86.37 87.39",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Recall",
+   "value": "86.37",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Ske",
+   "page": "4",
+   "quote": "32-clients-Ske 88.43 86.37 87.39",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "F1-score",
+   "value": "87.39",
+   "unit": "%",
+   "dataset": "CoNLL2003",
+   "model": "Bi-LSTM-CRF",
+   "condition": "32-clients-Ske",
+   "page": "4",
+   "quote": "32-clients-Ske 88.43 86.37 87.39",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 6.86,
+ "llm_calls": 2,
+ "input_tokens": 7421,
+ "output_tokens": 1866,
+ "llm_seconds": 5.1,
+ "cost_usd": 0.006891,
+ "log": [
+  "ingest: 6 pages, 1 tables, 0 new chunks",
+  "plan: datasets=['CoNLL2003'] metrics=['F1-score', 'accuracy']",
+  "retrieve: 7 queries -> 15 passages (17132 chars)",
+  "extract: 15 claims",
+  "verify (round 0): {'verified': 15, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 15, dropped 0"
+ ]
+}

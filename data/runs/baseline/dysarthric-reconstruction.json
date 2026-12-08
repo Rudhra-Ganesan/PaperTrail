@@ -1,0 +1,409 @@
+{
+ "paper_id": "dysarthric-reconstruction",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "The Effectiveness of Time Stretching for Enhancing Dysarthric Speech for Improved Dysarthric Speech Recognition",
+ "task": "dysarthric speech recognition",
+ "claims": [
+  {
+   "metric": "PER",
+   "value": "48.0",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Control (Healthy)",
+   "condition": "Average (Healthy)",
+   "page": "4",
+   "quote": "Control (Healthy) 48.0%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.3,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "71.8",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric",
+   "condition": "Average (Dysarthric)",
+   "page": "4",
+   "quote": "Dysarthric 71.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "83.3",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC 83.3%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 4 (match 76%)"
+    ],
+    "quote_score": 76.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "82.8",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + DTW",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + DTW 82.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "84.0",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP 84.0%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 4 (match 85%)"
+    ],
+    "quote_score": 84.6,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "86.2",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + DTW",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + DTW 86.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "78.5",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC 78.5%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 4 (match 81%)"
+    ],
+    "quote_score": 81.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "106.1",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC 106.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 88.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "103.1",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + DTW",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + DTW 103.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.7,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "106.9",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP 106.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 92.6,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "109.8",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + DTW",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + DTW 109.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "95.3",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC 95.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 85.7,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "66.4",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "Dysarthric + TS 66.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 85.7,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "72.4",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + TS 72.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "72.3",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + DTW + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + DTW + TS 72.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 96.4,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "78.1",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + TS 78.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 96.8,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "76.7",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + DTW + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + DTW + TS 76.7%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "66.8",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC + TS",
+   "condition": "Average (Male)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC + TS 66.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 92.3,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "73.4",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "Dysarthric + TS 73.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 95.2,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "79.2",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + TS 79.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "83.3",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + DTW + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + DTW + TS 83.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 92.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "79.7",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + TS 79.7%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 96.8,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "82.6",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC + 2-STEP + DTW + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "CycleGAN-VC + 2-STEP + DTW + TS 82.6%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "73.2",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC + TS",
+   "condition": "Average (Female)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC + TS 73.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 96.2,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 9.93,
+ "llm_calls": 1,
+ "input_tokens": 11684,
+ "output_tokens": 2349,
+ "llm_seconds": 6.44,
+ "cost_usd": 0.009378,
+ "log": [
+  "single prompt over full text"
+ ]
+}

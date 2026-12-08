@@ -1,0 +1,104 @@
+{
+ "paper_id": "skin-lesion",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Automatic Skin Lesion Segmentation Using Deep Fully Convolutional Networks",
+ "task": "Skin Lesion Segmentation",
+ "claims": [
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.738",
+   "unit": "",
+   "dataset": "ISIC 2018 Challenge Task 1",
+   "model": "Model-I",
+   "condition": "validation set",
+   "page": "4",
+   "quote": "0.738",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.731",
+   "unit": "",
+   "dataset": "ISIC 2018 Challenge Task 1",
+   "model": "Model-II",
+   "condition": "validation set",
+   "page": "4",
+   "quote": "0.731",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.724",
+   "unit": "",
+   "dataset": "ISIC 2018 Challenge Task 1",
+   "model": "Model-III",
+   "condition": "validation set",
+   "page": "4",
+   "quote": "0.724",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.730",
+   "unit": "",
+   "dataset": "ISIC 2018 Challenge Task 1",
+   "model": "Model-IV",
+   "condition": "validation set",
+   "page": "4",
+   "quote": "0.730",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Segmentation Scores",
+   "value": "0.749",
+   "unit": "",
+   "dataset": "ISIC 2018 Challenge Task 1",
+   "model": "Model-IV",
+   "condition": "validation set",
+   "page": "4",
+   "quote": "0.749",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.44,
+ "llm_calls": 2,
+ "input_tokens": 3968,
+ "output_tokens": 701,
+ "llm_seconds": 5.05,
+ "cost_usd": 0.002943,
+ "log": [
+  "ingest: 4 pages, 1 tables, 0 new chunks",
+  "plan: datasets=['ISIC 2018 Challenge Task 1'] metrics=['Dice coefficient', 'Jaccard index', 'Accuracy', 'Sensitivity', 'Specificity']",
+  "retrieve: 7 queries -> 7 passages (6632 chars)",
+  "extract: 5 claims",
+  "verify (round 0): {'verified': 5, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 5, dropped 0"
+ ]
+}

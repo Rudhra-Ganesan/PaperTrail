@@ -1,0 +1,296 @@
+{
+ "paper_id": "gnn",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "A Deep Graph Wavelet Convolutional Neural Network for Semi-supervised Node Classification",
+ "task": "Semi-supervised node classification",
+ "claims": [
+  {
+   "metric": "classification accuracy",
+   "value": "73.3",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] | 73.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "81.2",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "ChebyNet",
+   "condition": "overall",
+   "page": "5",
+   "quote": "ChebyNet [30] | 81.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "81.5",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] | 81.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "83.1",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GAT",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GAT [32] | 83.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "83.3",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "APPNP",
+   "condition": "overall",
+   "page": "5",
+   "quote": "APPNP [13] | 83.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "85.5",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] | 85.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "86.4",
+   "unit": "%",
+   "dataset": "Cora",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC | 86.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "58.9",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] | 58.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "69.8",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "ChebyNet",
+   "condition": "overall",
+   "page": "5",
+   "quote": "ChebyNet [30] | 69.8%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 84%)"
+    ],
+    "quote_score": 84.2,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "70.3",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] | 70.3%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 79%)"
+    ],
+    "quote_score": 78.6,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "73.4",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] | 73.4%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 81%)"
+    ],
+    "quote_score": 81.2,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "75.0",
+   "unit": "%",
+   "dataset": "CiteSeer",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC | 75.0%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 85%)"
+    ],
+    "quote_score": 84.6,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "73.9",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "Spectral CNN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "Spectral CNN [24] | 73.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 95.7,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "79.0",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "GCN",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCN [25] | 79.0%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 79%)"
+    ],
+    "quote_score": 78.6,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "80.3",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "GCNII",
+   "condition": "overall",
+   "page": "5",
+   "quote": "GCNII [15] | 80.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "classification accuracy",
+   "value": "81.6",
+   "unit": "%",
+   "dataset": "Pubmed",
+   "model": "DeepGWC",
+   "condition": "overall",
+   "page": "5",
+   "quote": "DeepGWC | 81.6%",
+   "check": {
+    "status": "weak",
+    "reasons": [
+     "evidence quote not found on cited page 5 (match 85%)"
+    ],
+    "quote_score": 84.6,
+    "found_page": 5
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 28.39,
+ "llm_calls": 4,
+ "input_tokens": 26569,
+ "output_tokens": 2879,
+ "llm_seconds": 18.22,
+ "cost_usd": 0.015168,
+ "log": [
+  "ingest: 8 pages, 3 tables, 0 new chunks",
+  "plan: datasets=['Cora', 'Citeseer', 'Pubmed'] metrics=['classification accuracy']",
+  "retrieve: 7 queries -> 17 passages (19341 chars)",
+  "extract: 16 claims",
+  "verify (round 0): {'verified': 10, 'weak': 6, 'unsupported': 0}",
+  "repair: 6 flagged -> 6 fixed, 0 dropped",
+  "verify (round 1): {'verified': 10, 'weak': 6, 'unsupported': 0}",
+  "repair: 6 flagged -> 6 fixed, 0 dropped",
+  "verify (round 2): {'verified': 10, 'weak': 6, 'unsupported': 0}",
+  "finalize: kept 16, dropped 0"
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "paper_id": "ts-anomaly",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "LLM-Enhanced Reinforcement Learning for Time Series Anomaly Detection",
+ "task": "Time series anomaly detection",
+ "claims": [
+  {
+   "metric": "detection accuracy",
+   "value": "0.2534",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "THOC",
+   "condition": "F1",
+   "page": "5",
+   "quote": "THOC [21] 0.1495 0.8326 0.2534 0.0997 0.5307 0.1679",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.5654",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "TranAD",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TranAD [22] 0.4185 0.8712 0.5654 0.2649 0.5661 0.3609",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.4841",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "TS2Vec",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TS2Vec [23] 0.3929 0.6305 0.4841 0.1033 0.5295 0.1728",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.1124",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "DCdetector",
+   "condition": "F1",
+   "page": "5",
+   "quote": "DCdetector [24] 0.0598 0.9434 0.1124 0.0432 0.9967 0.0828",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.5135",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "TimesNet",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TimesNet [25] 0.3808 0.7883 0.5135 0.2450 0.5474 0.3385",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.7233",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "CARLA",
+   "condition": "F1",
+   "page": "5",
+   "quote": "CARLA [26] 0.5747 0.9755 0.7233 0.4276 0.6362 0.5114",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.1372",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "Proposed Method + GPT-3.5",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + GPT-3.5 0.0742 0.9130 0.1372 0.5370 0.4061 0.4625",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.7413",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "Proposed Method + Llama-3.2-3B",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + Llama-3.2-3B 0.6051 0.9565 0.7413 0.3813 0.8685 0.5300",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.5555",
+   "unit": "",
+   "dataset": "Yahoo-A1",
+   "model": "Proposed Method + Phi-2",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + Phi-2 0.6666 0.4761 0.5555 0.8461 0.2541 0.3908",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.1679",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "THOC",
+   "condition": "F1",
+   "page": "5",
+   "quote": "THOC [21] 0.1495 0.8326 0.2534 0.0997 0.5307 0.1679",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.3609",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "TranAD",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TranAD [22] 0.4185 0.8712 0.5654 0.2649 0.5661 0.3609",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.1728",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "TS2Vec",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TS2Vec [23] 0.3929 0.6305 0.4841 0.1033 0.5295 0.1728",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.0828",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "DCdetector",
+   "condition": "F1",
+   "page": "5",
+   "quote": "DCdetector [24] 0.0598 0.9434 0.1124 0.0432 0.9967 0.0828",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.3385",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "TimesNet",
+   "condition": "F1",
+   "page": "5",
+   "quote": "TimesNet [25] 0.3808 0.7883 0.5135 0.2450 0.5474 0.3385",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.5114",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "CARLA",
+   "condition": "F1",
+   "page": "5",
+   "quote": "CARLA [26] 0.5747 0.9755 0.7233 0.4276 0.6362 0.5114",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.4625",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "Proposed Method + GPT-3.5",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + GPT-3.5 0.0742 0.9130 0.1372 0.5370 0.4061 0.4625",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.5300",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "Proposed Method + Llama-3.2-3B",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + Llama-3.2-3B 0.6051 0.9565 0.7413 0.3813 0.8685 0.5300",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  },
+  {
+   "metric": "detection accuracy",
+   "value": "0.3908",
+   "unit": "",
+   "dataset": "SMD",
+   "model": "Proposed Method + Phi-2",
+   "condition": "F1",
+   "page": "5",
+   "quote": "Proposed Method + Phi-2 0.6666 0.4761 0.5555 0.8461 0.2541 0.3908",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 9.49,
+ "llm_calls": 2,
+ "input_tokens": 6912,
+ "output_tokens": 2549,
+ "llm_seconds": 7.18,
+ "cost_usd": 0.008446,
+ "log": [
+  "ingest: 5 pages, 2 tables, 0 new chunks",
+  "plan: datasets=['Yahoo-A1', 'SMD'] metrics=['detection accuracy']",
+  "retrieve: 7 queries -> 16 passages (17878 chars)",
+  "extract: 18 claims",
+  "verify (round 0): {'verified': 18, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 18, dropped 0"
+ ]
+}

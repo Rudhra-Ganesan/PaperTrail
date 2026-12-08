@@ -1,0 +1,328 @@
+{
+ "paper_id": "object-detection",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Bottom-up Object Detection by Grouping Extreme and Center Points",
+ "task": "Object Detection",
+ "claims": [
+  {
+   "metric": "bounding box AP",
+   "value": "43.7",
+   "unit": "%",
+   "dataset": "COCO test-dev",
+   "model": "ExtremeNet (MS)",
+   "condition": "multi-scale testing",
+   "page": "2",
+   "quote": "Our proposed method achieves a bounding box AP of 43.7% on COCO test-dev",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "34.6",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "Ours+DEXTR",
+   "condition": "Pascal VOC pre-trained DEXTR model",
+   "page": "2",
+   "quote": "A Pascal VOC [8, 14] pre-trained DEXTR [29] model yields a Mask AP of 34.6%, without using any COCO mask annotations.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "40.3",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "overall",
+   "page": "6",
+   "quote": "40.3 55.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "43.3",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/ multi-scale testing",
+   "page": "6",
+   "quote": "w/ multi-scale testing 43.3 59.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "38.2",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/o Center grouping",
+   "page": "6",
+   "quote": "w/o Center grouping 38.2 53.8",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "39.6",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/o Edge aggregation",
+   "page": "6",
+   "quote": "w/o Edge aggregation 39.6 54.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "40.0",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/o Ghost removal",
+   "page": "6",
+   "quote": "w/o Ghost removal 40.0 54.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "48.6",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/ gt center",
+   "page": "6",
+   "quote": "w/ gt center 48.6 62.1",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "56.3",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/ gt extreme",
+   "page": "6",
+   "quote": "w/ gt extreme 56.3 67.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "79.8",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/ gt extreme + center",
+   "page": "6",
+   "quote": "w/ gt extreme + center 79.8 94.5",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "86.0",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "ExtremeNet",
+   "condition": "w/ gt ex. + ct. + offset",
+   "page": "6",
+   "quote": "w/ gt ex. + ct. + offset 86.0 94.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "42.1",
+   "unit": "%",
+   "dataset": "COCO test-dev",
+   "model": "CornerNet (MS)",
+   "condition": "multi-scale testing",
+   "page": "7",
+   "quote": "CornerNet (MS) [22] Hourglass-104 511 × 511 42.1 57.8 45.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "40.2",
+   "unit": "%",
+   "dataset": "COCO test-dev",
+   "model": "ExtremeNet (SS)",
+   "condition": "single-scale testing",
+   "page": "7",
+   "quote": "ExtremeNet (SS) Hourglass-104 511 × 511 40.2 55.5 43.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "bounding box AP",
+   "value": "43.7",
+   "unit": "%",
+   "dataset": "COCO test-dev",
+   "model": "ExtremeNet (MS)",
+   "condition": "multi-scale testing",
+   "page": "7",
+   "quote": "ExtremeNet (MS) Hourglass-104 511 × 511 43.7 60.5 47.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "12.1",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "BBox",
+   "condition": "overall",
+   "page": "7",
+   "quote": "BBox 12.1 34.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "18.9",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "Ours octagon",
+   "condition": "overall",
+   "page": "7",
+   "quote": "Ours octagon 18.9 44.5",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "34.6",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "Ours+DEXTR",
+   "condition": "overall",
+   "page": "7",
+   "quote": "Ours+DEXTR [29] 34.6 54.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "34.0",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "Mask RCNN-50",
+   "condition": "overall",
+   "page": "7",
+   "quote": "Mask RCNN-50 [15] 34.0 55.5",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "Mask AP",
+   "value": "37.5",
+   "unit": "%",
+   "dataset": "COCO val2017",
+   "model": "Mask RCNN-101",
+   "condition": "overall",
+   "page": "7",
+   "quote": "Mask RCNN-101 [15] 37.5 60.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.99,
+ "llm_calls": 2,
+ "input_tokens": 10457,
+ "output_tokens": 2166,
+ "llm_seconds": 6.1,
+ "cost_usd": 0.008552,
+ "log": [
+  "ingest: 10 pages, 3 tables, 0 new chunks",
+  "plan: datasets=['COCO'] metrics=['bounding box AP', 'Mask AP']",
+  "retrieve: 7 queries -> 22 passages (24063 chars)",
+  "extract: 19 claims",
+  "verify (round 0): {'verified': 19, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 19, dropped 0"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "paper_id": "text-to-speech",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Luganda Text-to-Speech Machine",
+ "task": "Text-to-Speech",
+ "claims": [
+  {
+   "metric": "score",
+   "value": "71",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "overall",
+   "page": "7",
+   "quote": "The overall right answers were 71%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS rating",
+   "value": "5",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "Rating 1 (Bad)",
+   "page": "7",
+   "quote": "1 Bad No meaning understood 5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS rating",
+   "value": "20",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "Rating 2 (Poor)",
+   "page": "7",
+   "quote": "2 Poor Considerable effort required 20%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS rating",
+   "value": "49",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "Rating 3 (Fair)",
+   "page": "7",
+   "quote": "3 Fair Moderate effort required 49%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS rating",
+   "value": "22",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "Rating 4 (Good)",
+   "page": "7",
+   "quote": "4 Good Attention necessary 22%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS rating",
+   "value": "4",
+   "unit": "%",
+   "dataset": "Luganda corpus",
+   "model": "MARYTTS",
+   "condition": "Rating 5 (Excellent)",
+   "page": "7",
+   "quote": "5 Excellent No effort required 4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 6.13,
+ "llm_calls": 1,
+ "input_tokens": 8158,
+ "output_tokens": 539,
+ "llm_seconds": 3.19,
+ "cost_usd": 0.003795,
+ "log": [
+  "single prompt over full text"
+ ]
+}

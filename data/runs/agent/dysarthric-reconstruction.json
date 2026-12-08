@@ -1,0 +1,250 @@
+{
+ "paper_id": "dysarthric-reconstruction",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "The Effectiveness of Time Stretching for Enhancing Dysarthric Speech for Improved Dysarthric Speech Recognition",
+ "task": "dysarthric speech recognition and dysarthric speech enhancement",
+ "claims": [
+  {
+   "metric": "PER",
+   "value": "71.8%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric",
+   "condition": "Average (82.5%)",
+   "page": "4",
+   "quote": "Dysarthric | 71.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "91.2%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric",
+   "condition": "Average (48%)",
+   "page": "4",
+   "quote": "Dysarthric | 91.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "83.3%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC",
+   "condition": "Average (82.5%)",
+   "page": "4",
+   "quote": "CycleGAN-VC 110.4% 69.8% 72.7% 80.5% 83.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "106.1%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "CycleGAN-VC",
+   "condition": "Average (48%)",
+   "page": "4",
+   "quote": "CycleGAN-VC | 106.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 88.9,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "78.5%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC",
+   "condition": "Average (82.5%)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC 105.7% 71.4% 74.1% 62.9% 78.5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "95.3%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC",
+   "condition": "Average (48%)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC | 95.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 85.7,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "66.4%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric + TS",
+   "condition": "Average (82.5%)",
+   "page": "4",
+   "quote": "Dysarthric + TS | 66.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 85.7,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "73.4%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric + TS",
+   "condition": "Average (48%)",
+   "page": "4",
+   "quote": "Dysarthric + TS | 73.4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 95.2,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "66.8%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC + TS",
+   "condition": "Average (82.5%)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC + TS | 66.8%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 92.3,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "73.2%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "MaskCycleGAN-VC + TS",
+   "condition": "Average (48%)",
+   "page": "4",
+   "quote": "MaskCycleGAN-VC + TS | 73.2%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 96.2,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "77.9%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric",
+   "condition": "P [10], Average (82.5%)",
+   "page": "4",
+   "quote": "Dysarthric | 77.9%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 93.8,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "87.1%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "Dysarthric",
+   "condition": "P [10], Average (48%)",
+   "page": "4",
+   "quote": "Dysarthric | 87.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "73.3%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DiscoGAN",
+   "condition": "P [10], Average (82.5%)",
+   "page": "4",
+   "quote": "DiscoGAN - - - - 73.3%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "PER",
+   "value": "71.1%",
+   "unit": "%",
+   "dataset": "UASpeech",
+   "model": "DiscoGAN",
+   "condition": "P [10], Average (48%)",
+   "page": "4",
+   "quote": "DiscoGAN - - - - 73.3% - - - - 71.1%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 15.63,
+ "llm_calls": 3,
+ "input_tokens": 16304,
+ "output_tokens": 2080,
+ "llm_seconds": 13.3,
+ "cost_usd": 0.010091,
+ "log": [
+  "ingest: 6 pages, 2 tables, 0 new chunks",
+  "plan: datasets=['UASpeech'] metrics=['phoneme error rate', 'PER', 'phoneme recognition']",
+  "retrieve: 7 queries -> 17 passages (20363 chars)",
+  "extract: 14 claims",
+  "verify (round 0): {'verified': 10, 'weak': 4, 'unsupported': 0}",
+  "repair: 4 flagged -> 4 fixed, 0 dropped",
+  "verify (round 1): {'verified': 14, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 14, dropped 0"
+ ]
+}

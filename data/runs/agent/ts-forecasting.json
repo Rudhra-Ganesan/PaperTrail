@@ -1,0 +1,344 @@
+{
+ "paper_id": "ts-forecasting",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Multivariate Time Series Forecasting with Adaptive Non-Local Observables",
+ "task": "Multivariate time series forecasting",
+ "claims": [
+  {
+   "metric": "MSE",
+   "value": "0.137",
+   "unit": "",
+   "dataset": "ETTh1",
+   "model": "MTSF-ANO",
+   "condition": "H = 1",
+   "page": "4",
+   "quote": "0.137",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.338",
+   "unit": "",
+   "dataset": "ETTh1",
+   "model": "MTSF-ANO",
+   "condition": "H = 5",
+   "page": "4",
+   "quote": "0.338",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.388",
+   "unit": "",
+   "dataset": "ETTh1",
+   "model": "MTSF-ANO",
+   "condition": "H = 16",
+   "page": "4",
+   "quote": "0.388",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.426",
+   "unit": "",
+   "dataset": "ETTh1",
+   "model": "MTSF-ANO",
+   "condition": "H = 32",
+   "page": "4",
+   "quote": "0.426",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.427",
+   "unit": "",
+   "dataset": "ETTh1",
+   "model": "MTSF-ANO",
+   "condition": "H = 48",
+   "page": "4",
+   "quote": "0.427",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.079",
+   "unit": "",
+   "dataset": "ETTh2",
+   "model": "MTSF-ANO",
+   "condition": "H = 1",
+   "page": "4",
+   "quote": "0.079",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.121",
+   "unit": "",
+   "dataset": "ETTh2",
+   "model": "MTSF-ANO",
+   "condition": "H = 5",
+   "page": "4",
+   "quote": "0.121",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.180",
+   "unit": "",
+   "dataset": "ETTh2",
+   "model": "MTSF-ANO",
+   "condition": "H = 16",
+   "page": "4",
+   "quote": "0.180",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.225",
+   "unit": "",
+   "dataset": "ETTh2",
+   "model": "MTSF-ANO",
+   "condition": "H = 32",
+   "page": "4",
+   "quote": "0.225",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.264",
+   "unit": "",
+   "dataset": "ETTh2",
+   "model": "MTSF-ANO",
+   "condition": "H = 48",
+   "page": "4",
+   "quote": "0.264",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.048",
+   "unit": "",
+   "dataset": "ETTm1",
+   "model": "MTSF-ANO",
+   "condition": "H = 1",
+   "page": "4",
+   "quote": "0.048",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.110",
+   "unit": "",
+   "dataset": "ETTm1",
+   "model": "MTSF-ANO",
+   "condition": "H = 5",
+   "page": "4",
+   "quote": "0.110",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.328",
+   "unit": "",
+   "dataset": "ETTm1",
+   "model": "MTSF-ANO",
+   "condition": "H = 16",
+   "page": "4",
+   "quote": "0.328",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.594",
+   "unit": "",
+   "dataset": "ETTm1",
+   "model": "MTSF-ANO",
+   "condition": "H = 32",
+   "page": "4",
+   "quote": "0.594",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.720",
+   "unit": "",
+   "dataset": "ETTm1",
+   "model": "MTSF-ANO",
+   "condition": "H = 48",
+   "page": "4",
+   "quote": "0.720",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.034",
+   "unit": "",
+   "dataset": "ETTm2",
+   "model": "MTSF-ANO",
+   "condition": "H = 1",
+   "page": "4",
+   "quote": "0.034",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.059",
+   "unit": "",
+   "dataset": "ETTm2",
+   "model": "MTSF-ANO",
+   "condition": "H = 5",
+   "page": "4",
+   "quote": "0.059",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.100",
+   "unit": "",
+   "dataset": "ETTm2",
+   "model": "MTSF-ANO",
+   "condition": "H = 16",
+   "page": "4",
+   "quote": "0.100",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.146",
+   "unit": "",
+   "dataset": "ETTm2",
+   "model": "MTSF-ANO",
+   "condition": "H = 32",
+   "page": "4",
+   "quote": "0.146",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "MSE",
+   "value": "0.179",
+   "unit": "",
+   "dataset": "ETTm2",
+   "model": "MTSF-ANO",
+   "condition": "H = 48",
+   "page": "4",
+   "quote": "0.179",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.31,
+ "llm_calls": 2,
+ "input_tokens": 11690,
+ "output_tokens": 1926,
+ "llm_seconds": 5.1,
+ "cost_usd": 0.008322,
+ "log": [
+  "ingest: 5 pages, 6 tables, 0 new chunks",
+  "plan: datasets=['ETT datasets', 'ETTh1'] metrics=['MSE']",
+  "retrieve: 7 queries -> 14 passages (15107 chars)",
+  "extract: 20 claims",
+  "verify (round 0): {'verified': 20, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 20, dropped 0"
+ ]
+}

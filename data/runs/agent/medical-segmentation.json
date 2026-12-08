@@ -1,0 +1,152 @@
+{
+ "paper_id": "medical-segmentation",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Multi-Modality Abdominal Multi-Organ Segmentation with Deep Supervised 3D Segmentation Model",
+ "task": "abdominal multi-organ segmentation",
+ "claims": [
+  {
+   "metric": "Dice similarity coefficient",
+   "value": "0.8504",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "CT only task",
+   "page": "1",
+   "quote": "mean scores of Dice similarity coefficient and normalized surface dice are 0.8504 and 0.8476 for CT only task and CT/MRI task, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "normalized surface dice",
+   "value": "0.8476",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "CT/MRI task",
+   "page": "1",
+   "quote": "mean scores of Dice similarity coefficient and normalized surface dice are 0.8504 and 0.8476 for CT only task and CT/MRI task, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "Dice Similarity Coefficient",
+   "value": "0.8936",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "Task 1",
+   "page": "2",
+   "quote": "The results of our submission in Task 1 are DSC is 0.8936 and NSD is 0.8071.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "Normalized Surface Dice",
+   "value": "0.8071",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "Task 1",
+   "page": "2",
+   "quote": "The results of our submission in Task 1 are DSC is 0.8936 and NSD is 0.8071.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "DSC",
+   "value": "0.8880",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "Task 1",
+   "page": "2",
+   "quote": "The results of our submission in Task 1 are DSC is 0.8880 and NSD is 0.8071.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "NSD",
+   "value": "0.8071",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "Task 1",
+   "page": "2",
+   "quote": "The results of our submission in Task 1 are DSC is 0.8880 and NSD is 0.8071.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 2
+   }
+  },
+  {
+   "metric": "DSC",
+   "value": "0.8504",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "tasks 1 and 2",
+   "page": "3",
+   "quote": "The experimental results show that the mean scores of DSC and NSD are 0.8504 and 0.8476 for tasks 1 and 2, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  },
+  {
+   "metric": "NSD",
+   "value": "0.8476",
+   "unit": "",
+   "dataset": "AMOS 2022",
+   "model": "residual U-Net with deep supervision",
+   "condition": "tasks 1 and 2",
+   "page": "3",
+   "quote": "The experimental results show that the mean scores of DSC and NSD are 0.8504 and 0.8476 for tasks 1 and 2, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 3
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 13.69,
+ "llm_calls": 2,
+ "input_tokens": 3942,
+ "output_tokens": 1192,
+ "llm_seconds": 11.53,
+ "cost_usd": 0.004163,
+ "log": [
+  "ingest: 3 pages, 0 tables, 0 new chunks",
+  "plan: datasets=['AMOS 2022'] metrics=['Dice similarity coefficient', 'normalized surface dice']",
+  "retrieve: 7 queries -> 7 passages (6689 chars)",
+  "extract: 8 claims",
+  "verify (round 0): {'verified': 8, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 8, dropped 0"
+ ]
+}

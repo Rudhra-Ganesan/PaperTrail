@@ -1,0 +1,248 @@
+{
+ "paper_id": "qa-rag",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Same Agent, Different Answers: A Repeat-Aware Audit of Corpus-Induced Answer Churn in Retrieval-Augmented QA",
+ "task": "Evaluating answer-level compatibility and answer churn in retrieval-augmented QA systems following corpus expansion",
+ "claims": [
+  {
+   "metric": "normalized exact agreement",
+   "value": "25.250",
+   "unit": "%",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "within n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 25.250 | 18.813 | 6.438",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "normalized-exact accuracy",
+   "value": "18.813",
+   "unit": "%",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "cross n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 25.250 | 18.813 | 6.438",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "6.438",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "normalized exact, n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 25.250 | 18.813 | 6.438",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "blinded-semantic excess churn",
+   "value": "10.250",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "blind semantic, n1 -> n7",
+   "page": "6",
+   "quote": "Blind semantic | 89.125 | 78.875 | 10.250",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "normalized exact agreement",
+   "value": "64.500",
+   "unit": "%",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "within n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 64.500 | 61.500 | 3.000",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "normalized exact agreement",
+   "value": "61.500",
+   "unit": "%",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "cross n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 64.500 | 61.500 | 3.000",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "3.000",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "normalized exact, n1 -> n7",
+   "page": "6",
+   "quote": "Normalized exact | 64.500 | 61.500 | 3.000",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "blinded-semantic excess churn",
+   "value": "2.125",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "blind semantic, n1 -> n7",
+   "page": "6",
+   "quote": "Blind semantic | 96.750 | 94.625 | 2.125",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "10.563",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n0 -> n1",
+   "page": "7",
+   "quote": "NQ | n0 -> n1 | 10.563 | 33/400 (8.25%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.9,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "7.938",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n1 -> n3",
+   "page": "7",
+   "quote": "NQ | n1 -> n3 | 7.938 | 29/400 (7.25%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.6,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "6.313",
+   "unit": "pp",
+   "dataset": "Natural Questions",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n3 -> n7",
+   "page": "7",
+   "quote": "NQ | n3 -> n7 | 6.313 | 26/400 (6.50%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.6,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "1.500",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n0 -> n1",
+   "page": "7",
+   "quote": "TriviaQA | n0 -> n1 | 1.500 | 3/200 (1.50%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.9,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "2.125",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n1 -> n3",
+   "page": "7",
+   "quote": "TriviaQA | n1 -> n3 | 2.125 | 5/200 (2.50%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.9,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "excess answer churn",
+   "value": "0.875",
+   "unit": "pp",
+   "dataset": "TriviaQA",
+   "model": "deepseek-v4-flash",
+   "condition": "transition n3 -> n7",
+   "page": "7",
+   "quote": "TriviaQA | n3 -> n7 | 0.875 | 2/200 (1.00%)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.9,
+    "found_page": 7
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 7.31,
+ "llm_calls": 2,
+ "input_tokens": 9683,
+ "output_tokens": 1904,
+ "llm_seconds": 5.39,
+ "cost_usd": 0.007665,
+ "log": [
+  "ingest: 12 pages, 4 tables, 0 new chunks",
+  "plan: datasets=['Natural Questions', 'TriviaQA', 'FineWeb'] metrics=['normalized-exact accuracy', 'blinded-semantic excess churn', 'exact-match accuracy', 'normalized exact agreement', 'excess answer churn']",
+  "retrieve: 7 queries -> 22 passages (25315 chars)",
+  "extract: 14 claims",
+  "verify (round 0): {'verified': 14, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 14, dropped 0"
+ ]
+}

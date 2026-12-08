@@ -1,0 +1,15 @@
+{
+ "paper_id": "medical-segmentation",
+ "labeler": "claude-demo",
+ "seconds_spent": 0,
+ "complete": true,
+ "note": "Demo label made by Claude to smoke-test the eval. Replace with your own. Page 2 says 'Task 1' twice; the second set is taken as Task 2 (CT/MRI).",
+ "claims": [
+  {"metric": "mean DSC and NSD", "value": "0.8504", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 1 CT only", "page": 1},
+  {"metric": "mean DSC and NSD", "value": "0.8476", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 2 CT/MRI", "page": 1},
+  {"metric": "DSC", "value": "0.8936", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 1 validation phase", "page": 2},
+  {"metric": "NSD", "value": "0.8071", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 1 validation phase", "page": 2},
+  {"metric": "DSC", "value": "0.8880", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 2 validation phase", "page": 2},
+  {"metric": "NSD", "value": "0.8071", "unit": "", "dataset": "AMOS 2022", "model": "residual U-Net with deep supervision", "condition": "Task 2 validation phase", "page": 2}
+ ]
+}

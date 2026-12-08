@@ -1,0 +1,328 @@
+{
+ "paper_id": "eeg-emotion",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Dynamic-Attention-based EEG State Transition Modeling for Emotion Recognition",
+ "task": "EEG-based emotion recognition",
+ "claims": [
+  {
+   "metric": "accuracy",
+   "value": "75.4±5.5",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DAEST (ours)",
+   "condition": "FACED-2 binary classification",
+   "page": "6",
+   "quote": "DAEST (ours) | 75.4±5.5 | 59.3±7.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "59.3±7.7",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DAEST (ours)",
+   "condition": "FACED-9 nine-class classification",
+   "page": "6",
+   "quote": "DAEST (ours) | 75.4±5.5 | 59.3±7.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "60.9±3.2",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DE+MLP",
+   "condition": "FACED-2 binary classification",
+   "page": "6",
+   "quote": "DE+MLP | 60.9±3.2 | 35.0±4.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "35.0±4.6",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DE+MLP",
+   "condition": "FACED-9 nine-class classification",
+   "page": "6",
+   "quote": "DE+MLP | 60.9±3.2 | 35.0±4.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "67.8±4.1",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "CLISA",
+   "condition": "FACED-2 binary classification",
+   "page": "6",
+   "quote": "CLISA[59] | 67.8±4.1 | 43.2±5.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "43.2±5.9",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "CLISA",
+   "condition": "FACED-9 nine-class classification",
+   "page": "6",
+   "quote": "CLISA[59] | 67.8±4.1 | 43.2±5.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "36.9±3.3",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "GCPL",
+   "condition": "FACED-9 nine-class classification",
+   "page": "6",
+   "quote": "GCPL[62] | / | 36.9±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.1±3.6",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DAEST (ours)",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "DAEST (ours) | 88.1±3.6 | 73.6±12.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.6±12.7",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "DAEST (ours)",
+   "condition": "five-class classification",
+   "page": "6",
+   "quote": "DAEST (ours) | 88.1±3.6 | 73.6±12.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "79.9±8.7",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DE+MLP",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "DE+MLP | 79.9±8.7 | 59.3±17.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "59.3±17.2",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "DE+MLP",
+   "condition": "five-class classification",
+   "page": "6",
+   "quote": "DE+MLP | 79.9±8.7 | 59.3±17.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "85.3±8.0",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DResNet",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "DResNet[63] | 85.3_±_8.0 | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 91.7,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "86.7±7.1",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "PPDA",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "PPDA [64] | 86.7_±_7.1 | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.9,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "86.4±6.4",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "CLISA",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "CLISA[59] | 86.4_±_6.4 | 67.3_±_13.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "67.3±13.0",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "CLISA",
+   "condition": "five-class classification",
+   "page": "6",
+   "quote": "CLISA[59] | 86.4_±_6.4 | 67.3_±_13.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "82.0±5.9",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "LDG+Resnet101",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "LDG+Resnet101[65] | 82.0_±_5.9 | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 93.3,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "87.3±2.1",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "PCDG",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "PCDG[66] | 87.3_±_2.1 | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.7±6.0",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "GCPL",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "GCPL[62] | 80.7_±_6.0 | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.3±5.6",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DMMR",
+   "condition": "three-class classification",
+   "page": "6",
+   "quote": "DMMR[60] | **88.3**_±_**5.6** | /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 90.5,
+    "found_page": 6
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 19.32,
+ "llm_calls": 2,
+ "input_tokens": 7348,
+ "output_tokens": 2284,
+ "llm_seconds": 17.45,
+ "cost_usd": 0.007914,
+ "log": [
+  "ingest: 14 pages, 3 tables, 0 new chunks",
+  "plan: datasets=['FACED', 'SEED', 'SEED-V'] metrics=['accuracy']",
+  "retrieve: 8 queries -> 15 passages (17528 chars)",
+  "extract: 19 claims",
+  "verify (round 0): {'verified': 19, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 19, dropped 0"
+ ]
+}

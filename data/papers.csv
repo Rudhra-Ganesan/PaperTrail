@@ -1,0 +1,21 @@
+paper_id,arxiv_id,topic,title,pages,url
+dysarthric-asr,2305.10659v1,dysarthric-asr,Use of Speech Impairment Severity for Dysarthric Speech Recognition,5,https://arxiv.org/abs/2305.10659v1
+dysarthric-reconstruction,2201.04908v1,dysarthric-reconstruction,The Effectiveness of Time Stretching for Enhancing Dysarthric Speech for Improved Dysarthric Speech Recognition,6,https://arxiv.org/abs/2201.04908v1
+dysarthria-severity,2310.07264v1,dysarthria-severity,Classification of Dysarthria based on the Levels of Severity. A Systematic Review,14,https://arxiv.org/abs/2310.07264v1
+speech-enhancement,2406.03460v1,speech-enhancement,The PESQetarian: On the Relevance of Goodhart's Law for Speech Enhancement,5,https://arxiv.org/abs/2406.03460v1
+keyword-spotting,2110.07749v3,keyword-spotting,Attention-Free Keyword Spotting,7,https://arxiv.org/abs/2110.07749v3
+text-to-speech,2005.05447v1,text-to-speech,Luganda Text-to-Speech Machine,8,https://arxiv.org/abs/2005.05447v1
+sentiment,2607.05937v1,sentiment,Is Domain Adaptation Always Helpful? A Frozen-Backbone Study of Cross-Domain Sentiment Transfer,9,https://arxiv.org/abs/2607.05937v1
+ner,2203.15101v1,ner,Federated Named Entity Recognition,6,https://arxiv.org/abs/2203.15101v1
+machine-translation,2103.13272v2,machine-translation,Low-Resource Machine Translation Training Curriculum Fit for Low-Resource Languages,14,https://arxiv.org/abs/2103.13272v2
+image-classification,2105.07926v4,image-classification,Towards Robust Vision Transformer,13,https://arxiv.org/abs/2105.07926v4
+object-detection,1901.08043v3,object-detection,Bottom-up Object Detection by Grouping Extreme and Center Points,10,https://arxiv.org/abs/1901.08043v3
+medical-segmentation,2208.12041v1,medical-segmentation,Multi-Modality Abdominal Multi-Organ Segmentation with Deep Supervised 3D Segmentation Model,3,https://arxiv.org/abs/2208.12041v1
+skin-lesion,1807.06466v1,skin-lesion,Automatic Skin Lesion Segmentation Using Deep Fully Convolutional Networks,4,https://arxiv.org/abs/1807.06466v1
+ts-forecasting,2607.24399v1,ts-forecasting,Multivariate Time Series Forecasting with Adaptive Non-Local Observables,5,https://arxiv.org/abs/2607.24399v1
+ts-anomaly,2601.02511v1,ts-anomaly,LLM-Enhanced Reinforcement Learning for Time Series Anomaly Detection,5,https://arxiv.org/abs/2601.02511v1
+gnn,2102.09780v1,gnn,A Deep Graph Wavelet Convolutional Neural Network for Semi-supervised Node Classification,8,https://arxiv.org/abs/2102.09780v1
+recsys,1809.00979v1,recsys,Regularizing Matrix Factorization with User and Item Embeddings for Recommendation,10,https://arxiv.org/abs/1809.00979v1
+eeg-emotion,2411.04568v1,eeg-emotion,Dynamic-Attention-based EEG State Transition Modeling for Emotion Recognition,14,https://arxiv.org/abs/2411.04568v1
+har,1908.06134v1,har,Online Feature Selection for Activity Recognition using Reinforcement Learning with Multiple Feedback,7,https://arxiv.org/abs/1908.06134v1
+qa-rag,2608.22856v1,qa-rag,"Same Agent, Different Answers: A Repeat-Aware Audit of Corpus-Induced Answer Churn in Retrieval-Augmented QA",12,https://arxiv.org/abs/2608.22856v1

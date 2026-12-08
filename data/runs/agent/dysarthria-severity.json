@@ -1,0 +1,424 @@
+{
+ "paper_id": "dysarthria-severity",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Classification of Dysarthria based on the Levels of Severity. A Systematic Review",
+ "task": "Systematic review of automatic classification of dysarthria based on severity levels using machine learning and AI techniques",
+ "claims": [
+  {
+   "metric": "accuracy",
+   "value": "93.97",
+   "unit": "%",
+   "dataset": "not specified",
+   "model": "Ref.[63]",
+   "condition": "using MFCCs, constant-Q cepstral coefficients, prosody, articulation, phonation, and glottal functioning",
+   "page": "7",
+   "quote": "Ref.[63] using MFCCs, constant-Q cepstral coefficients, prosody, articulation, phonation, and glottal functioning achieved 93.97% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99.9",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "not specified",
+   "condition": "used a mix of spectral, cepstral, and frame-level features",
+   "page": "7",
+   "quote": "Another example is the study that achieved 99.9% with UA Speech dataset [65] used a mix of spectral, cepstral, and frame-level features.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.99",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "KNN",
+   "condition": "overall",
+   "page": "8",
+   "quote": "Among the selected datasets, the TORGO dataset exhibited moderate mean accuracies ranging from 73.99% (KNN) to 92.47% (DL)",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "92.47",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "DL",
+   "condition": "overall",
+   "page": "8",
+   "quote": "ranging from 73.99% (KNN) to 92.47% (DL), with a notable performance from CNN (88.15%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.15",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "CNN",
+   "condition": "overall",
+   "page": "8",
+   "quote": "with a notable performance from CNN (88.15%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "98.17",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "MLP",
+   "condition": "overall",
+   "page": "8",
+   "quote": "The UA Speech dataset showed higher mean accuracies, with MLP achieving 98.17% accuracy, followed closely by LSTM (96.94%) and CNN (96.23%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.94",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "LSTM",
+   "condition": "overall",
+   "page": "8",
+   "quote": "followed closely by LSTM (96.94%) and CNN (96.23%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.23",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "CNN",
+   "condition": "overall",
+   "page": "8",
+   "quote": "and CNN (96.23%).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "SVM",
+   "condition": "overall",
+   "page": "8",
+   "quote": "The Qolt dataset had lower mean accuracies, with SVM and RF achieving approximately 70% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "RF",
+   "condition": "overall",
+   "page": "8",
+   "quote": "with SVM and RF achieving approximately 70% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "94.45",
+   "unit": "%",
+   "dataset": "Numours",
+   "model": "SVM",
+   "condition": "overall",
+   "page": "8",
+   "quote": "Notably, the Numours dataset demonstrated high mean accuracies of 94.45% (SVM) and 95.8% (RF).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "95.8",
+   "unit": "%",
+   "dataset": "Numours",
+   "model": "RF",
+   "condition": "overall",
+   "page": "8",
+   "quote": "and 95.8% (RF).",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 8
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "77.28",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "SVM",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "In the TORGO dataset, SVM achieved a mean accuracy of 77.28%, while RF achieved 79.17% of mean accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "79.17",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "RF",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "while RF achieved 79.17% of mean accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.25",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "SVM",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "In the UA Speech dataset, both SVM and RF achieved accuracies above 80%, with SVM reaching 80.25% and RF reaching 82.69%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "82.69",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "RF",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "and RF reaching 82.69%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "SVM",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "the mean accuracies for SVM and RF dropped to 70% and 70%, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "70",
+   "unit": "%",
+   "dataset": "Qolt",
+   "model": "RF",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "dropped to 70% and 70%, respectively.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "95.8",
+   "unit": "%",
+   "dataset": "Numours",
+   "model": "RF",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "It’s important to note that RF achieved a high accuracy of 95.8% in the Numours dataset",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96",
+   "unit": "%",
+   "dataset": "Others",
+   "model": "SVM",
+   "condition": "audio-based classification",
+   "page": "9",
+   "quote": "while SVM achieved a remarkable accuracy of 96% in the Others dataset.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.15",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "CNN",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "In the TORGO dataset, CNN achieved an accuracy of 88.15%, while LSTM achieved 99.2% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "99.2",
+   "unit": "%",
+   "dataset": "TORGO",
+   "model": "LSTM",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "while LSTM achieved 99.2% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.23",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "CNN",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "In the UA Speech dataset, CNN demonstrated high accuracy of 96.23%, and LSTM achieved 96.94% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "96.94",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "LSTM",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "and LSTM achieved 96.94% accuracy.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "97",
+   "unit": "%",
+   "dataset": "UA Speech",
+   "model": "ResNet",
+   "condition": "image-based classification",
+   "page": "9",
+   "quote": "Notably, ResNet only yields accuracy for the UA Speech datasets around 97%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 9
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 11.11,
+ "llm_calls": 2,
+ "input_tokens": 8638,
+ "output_tokens": 2652,
+ "llm_seconds": 8.04,
+ "cost_usd": 0.009221,
+ "log": [
+  "ingest: 14 pages, 3 tables, 0 new chunks",
+  "plan: datasets=[] metrics=[]",
+  "retrieve: 7 queries -> 20 passages (26665 chars)",
+  "extract: 25 claims",
+  "verify (round 0): {'verified': 25, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 25, dropped 0"
+ ]
+}

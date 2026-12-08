@@ -1,0 +1,136 @@
+{
+ "paper_id": "text-to-speech",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Luganda Text-to-Speech Machine",
+ "task": "Text-to-Speech (TTS)",
+ "claims": [
+  {
+   "metric": "general score",
+   "value": "71",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "overall",
+   "page": "1",
+   "quote": "The results general score was 71%.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "general score",
+   "value": "71",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "overall right answers",
+   "page": "7",
+   "quote": "The overall right answers were 71%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS",
+   "value": "5",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "Rating 1 Bad",
+   "page": "7",
+   "quote": "1 Bad No meaning understood 5%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS",
+   "value": "20",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "Rating 2 Poor",
+   "page": "7",
+   "quote": "2 Poor Considerable effort required 20%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS",
+   "value": "49",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "Rating 3 Fair",
+   "page": "7",
+   "quote": "3 Fair Moderate effort required 49%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS",
+   "value": "22",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "Rating 4 Good",
+   "page": "7",
+   "quote": "4 Good Attention necessary 22%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "MOS",
+   "value": "4",
+   "unit": "%",
+   "dataset": "locally sourced Luganda language text and audio",
+   "model": "Luganda TTS",
+   "condition": "Rating 5 Excellent",
+   "page": "7",
+   "quote": "5 Excellent No effort required 4%",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 5.62,
+ "llm_calls": 2,
+ "input_tokens": 5938,
+ "output_tokens": 825,
+ "llm_seconds": 4.03,
+ "cost_usd": 0.003844,
+ "log": [
+  "ingest: 8 pages, 3 tables, 0 new chunks",
+  "plan: datasets=['locally sourced Luganda language text and audio'] metrics=['MRT', 'MOS', 'general score']",
+  "retrieve: 7 queries -> 16 passages (13460 chars)",
+  "extract: 7 claims",
+  "verify (round 0): {'verified': 7, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 7, dropped 0"
+ ]
+}

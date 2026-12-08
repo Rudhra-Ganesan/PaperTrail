@@ -1,0 +1,355 @@
+{
+ "paper_id": "recsys",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Regularizing Matrix Factorization with User and Item Embeddings for Recommendation",
+ "task": "Recommendation",
+ "claims": [
+  {
+   "metric": "Recall@5",
+   "value": "0.0137",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item-KNN",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item-KNN 0.0137 0.0338 0.0397",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.0338",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item-KNN",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item-KNN 0.0137 0.0338 0.0397",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0397",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item-KNN",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item-KNN 0.0137 0.0338 0.0397",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1020",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item2vec",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item2vec 0.1020 0.1001 0.0502",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1001",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item2vec",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item2vec 0.1020 0.1001 0.0502",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0502",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Item2vec",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Item2vec 0.1020 0.1001 0.0502",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1280",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "WMF",
+   "condition": "overall",
+   "page": "6",
+   "quote": "WMF 0.1280 0.1245 0.0655",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1245",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "WMF",
+   "condition": "overall",
+   "page": "6",
+   "quote": "WMF 0.1280 0.1245 0.0655",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0655",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "WMF",
+   "condition": "overall",
+   "page": "6",
+   "quote": "WMF 0.1280 0.1245 0.0655",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1460",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Cofactor",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Cofactor 0.1460 0.1381 0.0772",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1381",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Cofactor",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Cofactor 0.1460 0.1381 0.0772",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0772",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "Cofactor",
+   "condition": "overall",
+   "page": "6",
+   "quote": "Cofactor 0.1460 0.1381 0.0772",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1562",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1562 0.1458 0.0841",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1458",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1562 0.1458 0.0841",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0841",
+   "unit": "",
+   "dataset": "MovieLens-10M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1562 0.1458 0.0841",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1570",
+   "unit": "",
+   "dataset": "MovieLens-20M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1570 0.1461 0.0869",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1461",
+   "unit": "",
+   "dataset": "MovieLens-20M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1570 0.1461 0.0869",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.0869",
+   "unit": "",
+   "dataset": "MovieLens-20M",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1570 0.1461 0.0869",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 87.5,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "Recall@5",
+   "value": "0.1876",
+   "unit": "",
+   "dataset": "TasteProfile",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1876 0.1954 0.1025",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 93.3,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "NDCG@20",
+   "value": "0.1954",
+   "unit": "",
+   "dataset": "TasteProfile",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1876 0.1954 0.1025",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 93.3,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "MAP@10",
+   "value": "0.1025",
+   "unit": "",
+   "dataset": "TasteProfile",
+   "model": "RME",
+   "condition": "overall",
+   "page": "6",
+   "quote": "RME 0.1876 0.1954 0.1025",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 93.3,
+    "found_page": 6
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 14.53,
+ "llm_calls": 1,
+ "input_tokens": 21464,
+ "output_tokens": 2230,
+ "llm_seconds": 6.63,
+ "cost_usd": 0.012014,
+ "log": [
+  "single prompt over full text"
+ ]
+}

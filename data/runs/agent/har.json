@@ -1,0 +1,40 @@
+{
+ "paper_id": "har",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Online Feature Selection for Activity Recognition Using Reinforcement Learning with Multiple Feedback",
+ "task": "Online feature selection for activity recognition",
+ "claims": [
+  {
+   "metric": "activity recognition accuracy",
+   "value": "0.81",
+   "unit": "",
+   "dataset": "SPHERE challenge dataset",
+   "model": "Random",
+   "condition": "random classifier",
+   "page": "5",
+   "quote": "For reference, the performance of a classifier which labelled activities randomly would have an error rate of 0.81.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 6.16,
+ "llm_calls": 2,
+ "input_tokens": 7555,
+ "output_tokens": 295,
+ "llm_seconds": 3.04,
+ "cost_usd": 0.003004,
+ "log": [
+  "ingest: 7 pages, 1 tables, 0 new chunks",
+  "plan: datasets=['SPHERE challenge dataset'] metrics=['power consumption', 'activity recognition accuracy']",
+  "retrieve: 7 queries -> 16 passages (19950 chars)",
+  "extract: 1 claims",
+  "verify (round 0): {'verified': 1, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 1, dropped 0"
+ ]
+}

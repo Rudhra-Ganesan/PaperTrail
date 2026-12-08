@@ -1,0 +1,35 @@
+{
+ "paper_id": "har",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "ONLINE FEATURE SELECTION FOR ACTIVITY RECOGNITION USING REINFORCEMENT LEARNING WITH MULTIPLE FEEDBACK",
+ "task": "Activity Recognition / Feature Selection",
+ "claims": [
+  {
+   "metric": "error rate",
+   "value": "0.81",
+   "unit": "",
+   "dataset": "SPHERE challenge dataset",
+   "model": "random",
+   "condition": "randomly labelled activities",
+   "page": "5",
+   "quote": "For reference, the performance of a classiﬁer which labelled activities randomly would have an error rate of 0.81.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 5
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 15.39,
+ "llm_calls": 1,
+ "input_tokens": 8649,
+ "output_tokens": 156,
+ "llm_seconds": 12.59,
+ "cost_usd": 0.002985,
+ "log": [
+  "single prompt over full text"
+ ]
+}

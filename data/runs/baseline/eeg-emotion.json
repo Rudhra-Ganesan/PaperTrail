@@ -1,0 +1,323 @@
+{
+ "paper_id": "eeg-emotion",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Dynamic-Attention-based EEG State Transition Modeling for Emotion Recognition",
+ "task": "EEG-based emotion recognition",
+ "claims": [
+  {
+   "metric": "accuracy",
+   "value": "75.4 ± 5.5",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DAEST (ours)",
+   "condition": "binary classification of positive and negative emotions",
+   "page": "1",
+   "quote": "It achieved 75.4 ± 5.5% accuracy in the binary classification of positive and negative emotions",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "59.3 ± 7.7",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DAEST (ours)",
+   "condition": "nine-class discrete emotion classification",
+   "page": "1",
+   "quote": "and 59.3 ± 7.7% in nine-class discrete emotion classification on the FACED dataset",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.1 ± 3.6",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DAEST (ours)",
+   "condition": "three-class classification of positive, negative, and neutral emotions",
+   "page": "1",
+   "quote": "88.1 ± 3.6% in the three-class classification of positive, negative, and neutral emotions on the SEED dataset",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "73.6 ± 12.7",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "DAEST (ours)",
+   "condition": "five-class discrete emotion classification",
+   "page": "1",
+   "quote": "and 73.6 ± 12.7% in five-class discrete emotion classification on the SEED-V dataset.",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 1
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "60.9±3.2",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DE+MLP",
+   "condition": "FACED-2",
+   "page": "6",
+   "quote": "DE+MLP 60.9±3.2 35.0±4.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "35.0±4.6",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "DE+MLP",
+   "condition": "FACED-9",
+   "page": "6",
+   "quote": "DE+MLP 60.9±3.2 35.0±4.6",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "67.8±4.1",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "CLISA",
+   "condition": "FACED-2",
+   "page": "6",
+   "quote": "CLISA[59] 67.8±4.1 43.2±5.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "43.2±5.9",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "CLISA",
+   "condition": "FACED-9",
+   "page": "6",
+   "quote": "CLISA[59] 67.8±4.1 43.2±5.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "36.9±3.3",
+   "unit": "%",
+   "dataset": "FACED",
+   "model": "GCPL",
+   "condition": "FACED-9",
+   "page": "6",
+   "quote": "GCPL[62] / 36.9±3.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "79.9±8.7",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DE+MLP",
+   "condition": "overall",
+   "page": "6",
+   "quote": "DE+MLP 79.9±8.7 59.3±17.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "59.3±17.2",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "DE+MLP",
+   "condition": "overall",
+   "page": "6",
+   "quote": "DE+MLP 79.9±8.7 59.3±17.2",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "85.3±8.0",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DResNet",
+   "condition": "overall",
+   "page": "6",
+   "quote": "DResNet[63] 85.3±8.0 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "86.7±7.1",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "PPDA",
+   "condition": "overall",
+   "page": "6",
+   "quote": "PPDA [64] 86.7±7.1 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "86.4±6.4",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "CLISA",
+   "condition": "overall",
+   "page": "6",
+   "quote": "CLISA[59] 86.4±6.4 67.3±13.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "67.3±13.0",
+   "unit": "%",
+   "dataset": "SEED-V",
+   "model": "CLISA",
+   "condition": "overall",
+   "page": "6",
+   "quote": "CLISA[59] 86.4±6.4 67.3±13.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "82.0±5.9",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "LDG+Resnet101",
+   "condition": "overall",
+   "page": "6",
+   "quote": "LDG+Resnet101[65] 82.0±5.9 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "87.3±2.1",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "PCDG",
+   "condition": "overall",
+   "page": "6",
+   "quote": "PCDG[66] 87.3±2.1 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "80.7±6.0",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "GCPL",
+   "condition": "overall",
+   "page": "6",
+   "quote": "GCPL[62] 80.7±6.0 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  },
+  {
+   "metric": "accuracy",
+   "value": "88.3±5.6",
+   "unit": "%",
+   "dataset": "SEED",
+   "model": "DMMR",
+   "condition": "overall",
+   "page": "6",
+   "quote": "DMMR[60] 88.3±5.6 /",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 6
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 10.28,
+ "llm_calls": 1,
+ "input_tokens": 19320,
+ "output_tokens": 1986,
+ "llm_seconds": 4.7,
+ "cost_usd": 0.010761,
+ "log": [
+  "single prompt over full text"
+ ]
+}

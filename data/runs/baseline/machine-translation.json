@@ -1,0 +1,355 @@
+{
+ "paper_id": "machine-translation",
+ "method": "baseline",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Low-Resource Machine Translation Training Curriculum Fit for Low-Resource Languages",
+ "task": "Neural Machine Translation",
+ "claims": [
+  {
+   "metric": "BLEU",
+   "value": "31.4",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "Google Translate",
+   "condition": "en-gu",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "26.2",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "Google Translate",
+   "condition": "gu-en",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "23.1",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "Google Translate",
+   "condition": "en-kk",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "28.9",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "Google Translate",
+   "condition": "kk-en",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "22.7",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "Google Translate",
+   "condition": "en-so",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "27.7",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "Google Translate",
+   "condition": "so-en",
+   "page": "7",
+   "quote": "Google Translate | Supervised | Multilingual | 31.4 | 26.2 | 23.1 | 28.9 | 22.7 | 27.7",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "1.7",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLM + (BT + AE)",
+   "condition": "en-gu",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "1.2",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLM + (BT + AE)",
+   "condition": "gu-en",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "1.0",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLM + (BT + AE)",
+   "condition": "en-kk",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "1.3",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLM + (BT + AE)",
+   "condition": "kk-en",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "8.1",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "MLM + (BT + AE)",
+   "condition": "en-so",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "7.4",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "MLM + (BT + AE)",
+   "condition": "so-en",
+   "page": "7",
+   "quote": "MLM + (BT + AE) | Unsupervised | Bilingual | 1.7 | 1.2 | 1.0 | 1.3 | 8.1 | 7.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "15.0",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "en-gu, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "11.8",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "gu-en, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "5.6",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "en-kk, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "7.5",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "kk-en, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "14.7",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "en-so, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "13.9",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "so-en, time-constrained",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.0 | 11.8 | 5.6 | 7.5 | 14.7 | 13.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "29.3",
+   "unit": "",
+   "dataset": "Tracey et al. (2019)",
+   "model": "MLMcs + (BT + AE) + (BT + MT)",
+   "condition": "so-en, supervised",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MT) | Supervised | Bilingual | 13.0 | 7.7 | 7.9 | 10.7 | 23.6 | 29.3",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "15.9",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "en-gu, until convergence",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.9 | 13.2 | 5.5 | 7.2 | 14.6 | 14.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  },
+  {
+   "metric": "BLEU",
+   "value": "13.2",
+   "unit": "",
+   "dataset": "WMT19",
+   "model": "MLMcs + (BT + AE) + (BT + MTc)",
+   "condition": "gu-en, until convergence",
+   "page": "7",
+   "quote": "MLMcs + (BT + AE) + (BT + MTc) | Weakly-supervised | Bilingual | 15.9 | 13.2 | 5.5 | 7.2 | 14.6 | 14.0",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 7
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 14.67,
+ "llm_calls": 1,
+ "input_tokens": 19404,
+ "output_tokens": 2903,
+ "llm_seconds": 6.79,
+ "cost_usd": 0.013079,
+ "log": [
+  "single prompt over full text"
+ ]
+}

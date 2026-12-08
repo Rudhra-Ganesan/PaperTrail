@@ -1,0 +1,424 @@
+{
+ "paper_id": "keyword-spotting",
+ "method": "agent",
+ "model": "gemini-3.5-flash-lite",
+ "title": "Attention-Free Keyword Spotting",
+ "task": "Keyword Spotting",
+ "claims": [
+  {
+   "metric": "Accuracy",
+   "value": "96.9",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "Att-RNN",
+   "condition": "overall",
+   "page": "4",
+   "quote": "Att-RNN [2] 96.9 93.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "93.9",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "Att-RNN",
+   "condition": "overall",
+   "page": "4",
+   "quote": "Att-RNN [2] 96.9 93.9",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.0",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "Res-15",
+   "condition": "overall",
+   "page": "4",
+   "quote": "Res-15 [21] 98.0 96.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "96.4",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "Res-15",
+   "condition": "overall",
+   "page": "4",
+   "quote": "Res-15 [21] 98.0 96.4",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.0",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "MHAtt-RNN",
+   "condition": "overall",
+   "page": "4",
+   "quote": "MHAtt-RNN [14] 98.0 97.27",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.27",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "MHAtt-RNN",
+   "condition": "overall",
+   "page": "4",
+   "quote": "MHAtt-RNN [14] 98.0 97.27",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.11",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "AST-S",
+   "condition": "Pre. ImageNet",
+   "page": "4",
+   "quote": "AST-S [6] Pre. ImageNet 98.11 87",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.88",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "AST-P",
+   "condition": "Pre. ImageNet & Audioset",
+   "page": "4",
+   "quote": "AST-P [6] Pre. ImageNet & Audioset 97.88 87",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.56",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-3",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-3 [1] KD with MHAtt-RNN 98.56 97.69",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.69",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-3",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-3 [1] KD with MHAtt-RNN 98.56 97.69",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.43",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-2",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-2 [1] KD with MHAtt-RNN 98.43 97.74",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.74",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-2",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-2 [1] KD with MHAtt-RNN 98.43 97.74",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.08",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-1",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-1 [1] KD with MHAtt-RNN 98.08 96.95",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "96.95",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-1",
+   "condition": "KD with MHAtt-RNN",
+   "page": "4",
+   "quote": "KWT-1 [1] KD with MHAtt-RNN 98.08 96.95",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.54",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-3",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-3 [1] 98.54 97.51",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.51",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-3",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-3 [1] 98.54 97.51",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "98.21",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-2",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-2 [1] 98.21 97.53",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.53",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-2",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-2 [1] 98.21 97.53",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.72",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KWT-1",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-1 [1] 97.72 96.85",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "96.85",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KWT-1",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KWT-1 [1] 97.72 96.85",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.63",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KW-MLP",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KW-MLP 97.63 97.56",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.56",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KW-MLP",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KW-MLP 97.63 97.56",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.38",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KW-MLP10",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KW-MLP10 97.38 97.35",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.35",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-35",
+   "model": "KW-MLP10",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KW-MLP10 97.38 97.35",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  },
+  {
+   "metric": "Accuracy",
+   "value": "97.28",
+   "unit": "%",
+   "dataset": "Google Speech Commands V2-12",
+   "model": "KW-MLP8",
+   "condition": "overall",
+   "page": "4",
+   "quote": "KW-MLP8 97.28 97.26",
+   "check": {
+    "status": "verified",
+    "reasons": [],
+    "quote_score": 100.0,
+    "found_page": 4
+   }
+  }
+ ],
+ "dropped": [],
+ "seconds": 31.86,
+ "llm_calls": 2,
+ "input_tokens": 7254,
+ "output_tokens": 2801,
+ "llm_seconds": 28.94,
+ "cost_usd": 0.009179,
+ "log": [
+  "ingest: 7 pages, 2 tables, 0 new chunks",
+  "plan: datasets=['Google Speech Commands V2-12', 'Google Speech Commands V2-35'] metrics=['Accuracy']",
+  "retrieve: 7 queries -> 13 passages (14005 chars)",
+  "extract: 25 claims",
+  "verify (round 0): {'verified': 25, 'weak': 0, 'unsupported': 0}",
+  "finalize: kept 25, dropped 0"
+ ]
+}
